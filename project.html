@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Карточка проекта — cooptech</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="proto-banner">Кликабельный HTML-прототип ДАО КООПЕХ — рабочий макет UX/UI, не финальная продакшн-вёрстка</div>
+<header class="topbar">
+  <div class="topbar-left">
+    <span class="logo"><img class="logo-img" src="data:image/png;base64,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" alt="cooptech"></span>
+    <span class="platform-name">Социально-экономическая платформа</span>
+  </div>
+  <div class="topbar-right">
+    <input class="topbar-search" placeholder="Поиск по платформе...">
+    <a href="#">настройки</a>
+    <a href="login.html">выйти</a>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <nav>
+      <a href="my-page.html" class="">Моя страница</a>
+      <a href="messages.html" class="">Сообщения</a>
+      <a href="people.html" class="">Люди</a>
+      <a href="skills.html" class="">Навыки</a>
+      <a href="vacancies.html" class="">Вакансии</a>
+      <a href="resources.html" class="">Ресурсы</a>
+      <a href="projects.html" class="active">Проекты</a>
+      <a href="organizations.html" class="">Организации</a>
+    </nav>
+    <div class="ext-title">Расширения</div>
+    <nav>
+      <a href="ext-analytics.html">Аналитика</a>
+      <a href="digital-assets.html">Цифровые активы</a>
+      <a href="ext-education.html">Образование</a>
+      <a href="ext-programs.html">Целевые программы</a>
+      <a href="ext-auctions.html">Аукционы</a>
+      <a href="ext-libraries.html">Библиотеки</a>
+      <a href="ext-barter.html">Бартер</a>
+      <a href="ext-drive.html">Диск</a>
+      <a href="ext-health.html">Здоровье</a>
+      <a href="ext-events.html">Мероприятия</a>
+    </nav>
+  </aside>
+  <main class="main">
+
+    <div class="entity-tabs">
+      <a href="projects.html">Каталог проектов</a>
+      <a href="project.html" class="active">О проекте</a>
+      <a href="feed.html">Лента</a>
+      <a href="people.html">Участники</a>
+      <a href="#">Предложения</a>
+      <a href="messages.html">Чат</a>
+    </div>
+    <div class="search-row">
+      <input class="input" placeholder="Начните вводить имя или название">
+      <button class="button">Добавить проект</button>
+    </div>
+    <div class="detail-head">
+      <div style="flex:1"></div>
+      <div class="page-title" style="margin:0;text-align:center;flex:2">Строительный 3д принтер. Печать бетоном.</div>
+      <div class="action-stack" style="flex:1">
+        <button class="button">Принять участие</button>
+        <button class="button secondary">Подписаться на новости</button>
+      </div>
+    </div>
+    <div class="split">
+      <div class="illustration"><svg width="100%" height="100%" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#146B64"/>
+      <stop offset="1" stop-color="#0E4F4A"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C98A2B"/>
+      <stop offset="1" stop-color="#a86f1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="#E3EFED"/>
+  <g opacity="0.5" stroke="#146B64" stroke-width="1">
+    <line x1="60" y1="80" x2="160" y2="60"/>
+    <line x1="160" y1="60" x2="260" y2="100"/>
+    <line x1="260" y1="100" x2="340" y2="70"/>
+    <line x1="160" y1="60" x2="180" y2="160"/>
+    <line x1="260" y1="100" x2="220" y2="190"/>
+    <line x1="60" y1="80" x2="90" y2="180"/>
+    <line x1="90" y1="180" x2="220" y2="190"/>
+  </g>
+  <circle cx="60" cy="80" r="7" fill="url(#g1)"/>
+  <circle cx="160" cy="60" r="10" fill="url(#g1)"/>
+  <circle cx="260" cy="100" r="8" fill="url(#g2)"/>
+  <circle cx="340" cy="70" r="6" fill="url(#g1)"/>
+  <circle cx="180" cy="160" r="6" fill="url(#g2)"/>
+  <circle cx="220" cy="190" r="9" fill="url(#g1)"/>
+  <circle cx="90" cy="180" r="5" fill="url(#g2)"/>
+  <rect x="150" y="140" width="70" height="55" rx="3" fill="#ffffff" stroke="#146B64" stroke-width="1.5"/>
+  <polyline points="150,140 185,115 220,140" fill="none" stroke="#146B64" stroke-width="1.5"/>
+</svg>
+</div>
+      <div class="info">
+        <div class="ring-stat">
+      <svg width="46" height="46" viewBox="0 0 46 46">
+        <circle cx="23.0" cy="23.0" r="19.0" fill="none" stroke="var(--line)" stroke-width="5"/>
+        <circle cx="23.0" cy="23.0" r="19.0" fill="none" stroke="var(--teal)" stroke-width="5"
+          stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="2.4"
+          transform="rotate(-90 23.0 23.0)"/>
+      </svg>
+      <div><div class="ring-value">98%</div><div class="ring-label">Готовность</div></div>
+    </div>
+        <div class="section-title" style="margin-top:18px">Описание</div>
+        <p style="color:var(--slate);margin:0">Мы разрабатываем 3D-принтер для печати бетоном доступного малоэтажного жилья.</p>
+      </div>
+    </div>
+    <div class="section-title">Для чего это?</div>
+    <p style="max-width:760px;color:var(--slate)">Чтобы отрабатывать технические решения, которые потом будут использоваться при создании большого 3D-принтера, которым можно будет печатать одно-двухэтажное жильё и хозяйственные постройки. Браться сразу за создание крупногабаритной установки (а она должна иметь область печати хотя бы 10×6×6 метров), не понимая толком, как её делать — дорого и неразумно.</p>
+    <hr class="divider">
+
+    
+    <div class="section-title">Необходимые материальные ресурсы</div>
+    <div class="res-list" style="margin-bottom:22px">
+      <div class="res-list-head"><div style="width:26px"></div><div style="flex:1">Ресурс</div><div style="width:110px">Кол-во</div><div style="width:110px">Стоимость</div><div style="width:110px">Доля/Пай</div><div style="width:110px"></div></div>
+      
+      <div class="res-row">
+        <div class="res-num">1.</div>
+        <div class="res-name">Двигатель асинхронный</div>
+        <div class="res-col">4 шт.</div>
+        <div class="res-col strong">150 000 руб.</div>
+        <div class="res-col strong">15%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">2.</div>
+        <div class="res-name">Стальной профиль 40x80</div>
+        <div class="res-col">95 м.</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">5%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">3.</div>
+        <div class="res-name">Концевик</div>
+        <div class="res-col">32 шт.</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">5%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">4.</div>
+        <div class="res-name">Болт 24 мм</div>
+        <div class="res-col">32 шт.</div>
+        <div class="res-col strong">200 000 руб.</div>
+        <div class="res-col strong">20%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">5.</div>
+        <div class="res-name">Гайка 24 мм</div>
+        <div class="res-col">32 шт.</div>
+        <div class="res-col strong">100 000 руб.</div>
+        <div class="res-col strong">10%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">6.</div>
+        <div class="res-name">Цемент</div>
+        <div class="res-col">50 тонн</div>
+        <div class="res-col strong">500 000 руб.</div>
+        <div class="res-col strong">50%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+    </div>
+    
+    <div class="section-title">Необходимые трудовые ресурсы</div>
+    <div class="res-list" style="margin-bottom:22px">
+      <div class="res-list-head"><div style="width:26px"></div><div style="flex:1">Ресурс</div><div style="width:110px">Квалификация</div><div style="width:110px">Стоимость</div><div style="width:110px">Доля/Пай</div><div style="width:110px"></div></div>
+      
+      <div class="res-row">
+        <div class="res-num">1.</div>
+        <div class="res-name">Инженер технолог</div>
+        <div class="res-col">4*</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">50%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">2.</div>
+        <div class="res-name">Конструктор</div>
+        <div class="res-col">3*</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">5%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">3.</div>
+        <div class="res-name">Уборка</div>
+        <div class="res-col">3*</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">5%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">4.</div>
+        <div class="res-name">Программирование ЧПУ</div>
+        <div class="res-col">4*</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">5%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+    </div>
+    
+    <div class="section-title">Необходимые интеллектуальные ресурсы</div>
+    <div class="res-list" style="margin-bottom:22px">
+      <div class="res-list-head"><div style="width:26px"></div><div style="flex:1">Ресурс</div><div style="width:110px">Кол-во</div><div style="width:110px">Стоимость</div><div style="width:110px">Доля/Пай</div><div style="width:110px"></div></div>
+      
+      <div class="res-row">
+        <div class="res-num">1.</div>
+        <div class="res-name">3D модель дома</div>
+        <div class="res-col">—</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">5%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">2.</div>
+        <div class="res-name">Чертёж 3D принтера</div>
+        <div class="res-col">—</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">5%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+    </div>
+    
+    <div class="section-title">Необходимые финансовые ресурсы</div>
+    <div class="res-list" style="margin-bottom:22px">
+      <div class="res-list-head"><div style="width:26px"></div><div style="flex:1">Ресурс</div><div style="width:110px">Кол-во</div><div style="width:110px">Стоимость</div><div style="width:110px">Доля/Пай</div><div style="width:110px"></div></div>
+      
+      <div class="res-row">
+        <div class="res-num">1.</div>
+        <div class="res-name">Гос. пошлина</div>
+        <div class="res-col">—</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">5%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+      <div class="res-row">
+        <div class="res-num">2.</div>
+        <div class="res-name">Электроэнергия</div>
+        <div class="res-col">—</div>
+        <div class="res-col strong">50 000 руб.</div>
+        <div class="res-col strong">5%</div>
+        <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
+      </div>
+    </div>
+
+    <hr class="divider">
+    <div class="section-title">Населённые пункты реализации проекта</div>
+    <span class="chip">📍 Москва</span><span class="chip">📍 Красноярск</span>
+
+    <hr class="divider">
+    <div class="section-title">Сроки и этапы реализации проекта</div>
+    <div class="sched-tabs">
+      <span class="active">Дорожная карта</span><span>СГП</span><span>Каскад</span><span>Доски</span>
+    </div>
+    <div class="sched-diagram"><svg viewBox="0 0 660 200" width="100%">
+  <g stroke="#8a938e" stroke-width="1.5" fill="none">
+    <line x1="35" y1="95" x2="135" y2="50"/>
+    <line x1="35" y1="95" x2="135" y2="150"/>
+    <line x1="135" y1="50" x2="255" y2="95"/>
+    <line x1="135" y1="150" x2="255" y2="95"/>
+    <line x1="135" y1="50" x2="255" y2="165"/>
+    <line x1="255" y1="95" x2="375" y2="50"/>
+    <line x1="255" y1="165" x2="480" y2="95"/>
+    <line x1="375" y1="50" x2="480" y2="95"/>
+    <line x1="480" y1="95" x2="600" y2="95"/>
+  </g>
+  <g font-family="Inter, sans-serif" font-size="11" fill="#5b6460">
+    <text x="75" y="65">3</text><text x="75" y="130">5</text>
+    <text x="185" y="65">4</text><text x="185" y="140">1</text><text x="195" y="175">5</text>
+    <text x="305" y="65">3</text><text x="360" y="140">4</text>
+    <text x="425" y="65">2</text><text x="535" y="85">6</text>
+  </g>
+  <g font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">
+    <circle cx="35" cy="95" r="16" fill="#146B64"/><text x="35" y="99" text-anchor="middle" fill="#fff">1</text>
+    <circle cx="135" cy="50" r="16" fill="#146B64"/><text x="135" y="54" text-anchor="middle" fill="#fff">2</text>
+    <circle cx="135" cy="150" r="16" fill="#C98A2B"/><text x="135" y="154" text-anchor="middle" fill="#fff">3</text>
+    <circle cx="255" cy="95" r="16" fill="#146B64"/><text x="255" y="99" text-anchor="middle" fill="#fff">4</text>
+    <circle cx="255" cy="165" r="16" fill="#C98A2B"/><text x="255" y="169" text-anchor="middle" fill="#fff">6</text>
+    <circle cx="375" cy="50" r="16" fill="#146B64"/><text x="375" y="54" text-anchor="middle" fill="#fff">5</text>
+    <circle cx="480" cy="95" r="16" fill="#146B64"/><text x="480" y="99" text-anchor="middle" fill="#fff">7</text>
+    <circle cx="600" cy="95" r="16" fill="#14171A"/><text x="600" y="99" text-anchor="middle" fill="#fff">8</text>
+  </g>
+</svg></div>
+    <div class="card" style="padding:6px 14px"><div class="task-phase"><span>1. Подготовка площадки</span><span>36 дней</span></div><div class="task-sub"><span>1.1. Котлован</span><span style="display:flex;align-items:center;gap:18px"><span>20 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-sub"><span>1.2. Сваи</span><span style="display:flex;align-items:center;gap:18px"><span>12 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-sub"><span>1.3. Стяжка</span><span style="display:flex;align-items:center;gap:18px"><span>4 дня</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-phase"><span>2. Сборка каркаса принтера</span><span>28 дней</span></div><div class="task-sub"><span>2.1. Разметка заготовок</span><span style="display:flex;align-items:center;gap:18px"><span>20 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-sub"><span>2.2. Раскрой металла</span><span style="display:flex;align-items:center;gap:18px"><span>12 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-sub"><span>2.3. Сварка каркаса</span><span style="display:flex;align-items:center;gap:18px"><span>4 дня</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div></div>
+
+    <hr class="divider">
+    <div class="section-title">Выпускаемая продукция</div>
+    <p style="color:var(--slate);margin-top:-8px">Готовые единицы продукта можно забронировать заранее — по предзаказу, как на Kickstarter.</p>
+    <div class="output-row"><div class="output-tile"><div class="out-icon"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <polygon points="50,22 82,48 82,80 18,80 18,48" fill="#146B64" opacity="0.55"/>
+  <rect x="42" y="58" width="16" height="22" fill="#E3EFED"/>
+</svg></div><div class="out-label">Одноэтажный дом</div><button class="button secondary" style="width:100%;padding:6px 0;font-size:11.5px">Забронировать</button></div><div class="output-tile"><div class="out-icon"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <polygon points="50,22 82,48 82,80 18,80 18,48" fill="#146B64" opacity="0.55"/>
+  <rect x="42" y="58" width="16" height="22" fill="#E3EFED"/>
+</svg></div><div class="out-label">Одноэтажный дом</div><button class="button secondary" style="width:100%;padding:6px 0;font-size:11.5px">Забронировать</button></div><div class="output-tile mine"><div class="out-icon"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <polygon points="50,22 82,48 82,80 18,80 18,48" fill="#146B64" opacity="0.55"/>
+  <rect x="42" y="58" width="16" height="22" fill="#E3EFED"/>
+</svg></div><div class="out-label">Одноэтажный дом</div><button class="button secondary" style="width:100%;padding:6px 0;font-size:11.5px">Забронирован</button></div><div class="output-tile"><div class="out-icon"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <polygon points="50,22 82,48 82,80 18,80 18,48" fill="#146B64" opacity="0.55"/>
+  <rect x="42" y="58" width="16" height="22" fill="#E3EFED"/>
+</svg></div><div class="out-label">Одноэтажный дом</div><button class="button secondary" style="width:100%;padding:6px 0;font-size:11.5px">Забронировать</button></div><div class="output-tile"><div class="out-icon"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <polygon points="50,22 82,48 82,80 18,80 18,48" fill="#146B64" opacity="0.55"/>
+  <rect x="42" y="58" width="16" height="22" fill="#E3EFED"/>
+</svg></div><div class="out-label">Одноэтажный дом</div><button class="button secondary" style="width:100%;padding:6px 0;font-size:11.5px">Забронировать</button></div></div>
+
+    <hr class="divider">
+    <div class="section-title">Участники</div>
+    <a class="chip" href="person.html">Дашкевич Данил Игоревич</a><span class="chip">Иванова Мария</span>
+    <hr class="divider">
+    <div class="section-title">Условия участия</div>
+    <div style="color:var(--slate)"><label><input type="checkbox"> Выплаты дивидендов</label></div>
+    <div style="color:var(--slate)"><label><input type="checkbox"> Пай в кооперативе</label></div>
+    <div style="color:var(--slate)"><label><input type="checkbox"> Алгоритм распределения ресурсов по Чартаеву</label></div>
+    <div style="color:var(--slate)"><label><input type="checkbox"> Алгоритм распределения ресурсов «Компас» (Водянов)</label></div>
+
+  </main>
+</div>
+</body>
+</html>

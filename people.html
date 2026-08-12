@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Каталог людей — cooptech</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="proto-banner">Кликабельный HTML-прототип ДАО КООПЕХ — рабочий макет UX/UI, не финальная продакшн-вёрстка</div>
+<header class="topbar">
+  <div class="topbar-left">
+    <span class="logo"><img class="logo-img" src="data:image/png;base64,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" alt="cooptech"></span>
+    <span class="platform-name">Социально-экономическая платформа</span>
+  </div>
+  <div class="topbar-right">
+    <input class="topbar-search" placeholder="Поиск по платформе...">
+    <a href="#">настройки</a>
+    <a href="login.html">выйти</a>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <nav>
+      <a href="my-page.html" class="">Моя страница</a>
+      <a href="messages.html" class="">Сообщения</a>
+      <a href="people.html" class="active">Люди</a>
+      <a href="skills.html" class="">Навыки</a>
+      <a href="vacancies.html" class="">Вакансии</a>
+      <a href="resources.html" class="">Ресурсы</a>
+      <a href="projects.html" class="">Проекты</a>
+      <a href="organizations.html" class="">Организации</a>
+    </nav>
+    <div class="ext-title">Расширения</div>
+    <nav>
+      <a href="ext-analytics.html">Аналитика</a>
+      <a href="digital-assets.html">Цифровые активы</a>
+      <a href="ext-education.html">Образование</a>
+      <a href="ext-programs.html">Целевые программы</a>
+      <a href="ext-auctions.html">Аукционы</a>
+      <a href="ext-libraries.html">Библиотеки</a>
+      <a href="ext-barter.html">Бартер</a>
+      <a href="ext-drive.html">Диск</a>
+      <a href="ext-health.html">Здоровье</a>
+      <a href="ext-events.html">Мероприятия</a>
+    </nav>
+  </aside>
+  <main class="main">
+
+    <div class="entity-tabs">
+      <a href="people.html" class="active">Каталог людей</a>
+    </div>
+    <div class="search-row">
+      <input class="input" placeholder="Начните вводить имя или название">
+      <span class="view-toggle" style="margin-left:auto"><button id="view-list-btn" class="active" type="button" title="Списком">☰</button><button id="view-tile-btn" type="button" title="Плиткой">▦</button></span>
+    </div>
+    <div class="content-with-filter">
+      <div style="flex:1">
+        <div class="cat-section-title">
+          <span>Участники платформы <span style="font-weight:400;color:var(--slate);font-size:12.5px">— найдено <span id="people-count">33</span></span></span>
+        </div>
+        <div class="vacancy-list" id="people-grid">
+
+          <a class="vacancy-card" href="person.html" data-city="Сочи" data-category="Рабочий персонал" data-subcategory="Электромонтажник, электромонтер, техник-электрик" data-trust="92" data-skills="Электромонтаж,Кирпичная кладка,Веб-дизайн,Гравировка по стеклу">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=13" alt="Дашкевич Данил Игоревич" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Дашкевич Данил Игоревич</div>
+                <div class="vacancy-meta">📍 Сочи · 39 лет · Уровень доверия 92%</div>
+                <div class="vacancy-tags"><span class="chip">Электромонтаж</span><span class="chip">Кирпичная кладка</span><span class="chip">Веб-дизайн</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Красноярск" data-category="Рабочий персонал" data-subcategory="Бетонщик, арматурщик, каменщик" data-trust="78" data-skills="Кирпичная кладка">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=47" alt="Иванова Мария Петровна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Иванова Мария Петровна</div>
+                <div class="vacancy-meta">📍 Красноярск · 34 года · Уровень доверия 78%</div>
+                <div class="vacancy-tags"><span class="chip">Кирпичная кладка</span><span class="chip">Штукатурные работы</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Москва" data-category="Информационные технологии" data-subcategory="Программирование, Разработка" data-trust="65" data-skills="Программирование">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=33" alt="Петров Сергей Викторович" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Петров Сергей Викторович</div>
+                <div class="vacancy-meta">📍 Москва · 29 лет · Уровень доверия 65%</div>
+                <div class="vacancy-tags"><span class="chip">Программирование</span><span class="chip">Python</span><span class="chip">SQL</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Новосибирск" data-category="Рабочий персонал" data-subcategory="Сварщик" data-trust="70" data-skills="Сварка">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=4" alt="Козлов Артём Викторович" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Козлов Артём Викторович</div>
+                <div class="vacancy-meta">📍 Новосибирск · 24 года · Уровень доверия 70%</div>
+                <div class="vacancy-tags"><span class="chip">Сварка</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Санкт-Петербург" data-category="Финансы, бухгалтерия" data-subcategory="Бухгалтерия" data-trust="88" data-skills="Бухгалтерия">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=5" alt="Смирнова Екатерина Андреевна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Смирнова Екатерина Андреевна</div>
+                <div class="vacancy-meta">📍 Санкт-Петербург · 31 год · Уровень доверия 88%</div>
+                <div class="vacancy-tags"><span class="chip">Бухгалтерия</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Екатеринбург" data-category="Автомобильный бизнес" data-subcategory="Автослесарь, автомеханик" data-trust="95" data-skills="Автомеханика">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=6" alt="Волков Игорь Николаевич" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Волков Игорь Николаевич</div>
+                <div class="vacancy-meta">📍 Екатеринбург · 45 лет · Уровень доверия 95%</div>
+                <div class="vacancy-tags"><span class="chip">Автомеханика</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Казань" data-category="Строительство, недвижимость" data-subcategory="Дизайнер, художник" data-trust="73" data-skills="Дизайн интерьера">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=9" alt="Морозова Анна Сергеевна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Морозова Анна Сергеевна</div>
+                <div class="vacancy-meta">📍 Казань · 27 лет · Уровень доверия 73%</div>
+                <div class="vacancy-tags"><span class="chip">Дизайн интерьера</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Ростов-на-Дону" data-category="Транспорт, логистика, перевозки" data-subcategory="Логистика, ВЭД" data-trust="81" data-skills="Логистика">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=8" alt="Соколов Павел Дмитриевич" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Соколов Павел Дмитриевич</div>
+                <div class="vacancy-meta">📍 Ростов-на-Дону · 38 лет · Уровень доверия 81%</div>
+                <div class="vacancy-tags"><span class="chip">Логистика</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Пермь" data-category="Искусство, развлечения, массмедиа" data-subcategory="Флорист, декоратор" data-trust="90" data-skills="Флористика">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=10" alt="Лебедева Ольга Игоревна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Лебедева Ольга Игоревна</div>
+                <div class="vacancy-meta">📍 Пермь · 52 года · Уровень доверия 90%</div>
+                <div class="vacancy-tags"><span class="chip">Флористика</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Владивосток" data-category="Искусство, развлечения, массмедиа" data-subcategory="Фото, видео, звукооператоры" data-trust="60" data-skills="Фотография">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=14" alt="Новиков Максим Олегович" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Новиков Максим Олегович</div>
+                <div class="vacancy-meta">📍 Владивосток · 22 года · Уровень доверия 60%</div>
+                <div class="vacancy-tags"><span class="chip">Фотография</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Воронеж" data-category="Производство, сервисное обслуживание" data-subcategory="Швея, закройщик" data-trust="77" data-skills="Швея">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=16" alt="Кузнецова Дарья Викторовна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Кузнецова Дарья Викторовна</div>
+                <div class="vacancy-meta">📍 Воронеж · 29 лет · Уровень доверия 77%</div>
+                <div class="vacancy-tags"><span class="chip">Швея</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Уфа" data-category="Рабочий персонал" data-subcategory="Слесарь, сантехник" data-trust="84" data-skills="Сантехника">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=15" alt="Попов Артур Русланович" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Попов Артур Русланович</div>
+                <div class="vacancy-meta">📍 Уфа · 35 лет · Уровень доверия 84%</div>
+                <div class="vacancy-tags"><span class="chip">Сантехника</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Самара" data-category="Юристы" data-subcategory="Юрисконсульт" data-trust="92" data-skills="Юриспруденция">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=20" alt="Васильева Татьяна Михайловна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Васильева Татьяна Михайловна</div>
+                <div class="vacancy-meta">📍 Самара · 41 год · Уровень доверия 92%</div>
+                <div class="vacancy-tags"><span class="chip">Юриспруденция</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Омск" data-category="Рабочий персонал" data-subcategory="Столяр, плотник" data-trust="68" data-skills="Плотницкие работы">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=18" alt="Зайцев Роман Сергеевич" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Зайцев Роман Сергеевич</div>
+                <div class="vacancy-meta">📍 Омск · 26 лет · Уровень доверия 68%</div>
+                <div class="vacancy-tags"><span class="chip">Плотницкие работы</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Челябинск" data-category="Маркетинг, реклама, PR" data-subcategory="Маркетинг" data-trust="79" data-skills="Маркетинг">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=21" alt="Павлова Виктория Андреевна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Павлова Виктория Андреевна</div>
+                <div class="vacancy-meta">📍 Челябинск · 33 года · Уровень доверия 79%</div>
+                <div class="vacancy-tags"><span class="chip">Маркетинг</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Нижний Новгород" data-category="Сельское хозяйство" data-subcategory="Пчеловодство, животноводство" data-trust="97" data-skills="Пчеловодство">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=19" alt="Семёнов Николай Петрович" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Семёнов Николай Петрович</div>
+                <div class="vacancy-meta">📍 Нижний Новгород · 58 лет · Уровень доверия 97%</div>
+                <div class="vacancy-tags"><span class="chip">Пчеловодство</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Волгоград" data-category="Туризм, гостиницы, рестораны" data-subcategory="Повар, кондитер" data-trust="55" data-skills="Кулинария">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=22" alt="Голубева Мария Александровна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Голубева Мария Александровна</div>
+                <div class="vacancy-meta">📍 Волгоград · 20 лет · Уровень доверия 55%</div>
+                <div class="vacancy-tags"><span class="chip">Кулинария</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Краснодар" data-category="Производство, сервисное обслуживание" data-subcategory="Швея, закройщик" data-trust="89" data-skills="Кройка и шитьё">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=23" alt="Виноградов Денис Игоревич" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Виноградов Денис Игоревич</div>
+                <div class="vacancy-meta">📍 Краснодар · 47 лет · Уровень доверия 89%</div>
+                <div class="vacancy-tags"><span class="chip">Кройка и шитьё</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Тюмень" data-category="Информационные технологии" data-subcategory="Аналитика, Data Science" data-trust="83" data-skills="Веб-аналитика">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=25" alt="Медведева Юлия Олеговна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Медведева Юлия Олеговна</div>
+                <div class="vacancy-meta">📍 Тюмень · 36 лет · Уровень доверия 83%</div>
+                <div class="vacancy-tags"><span class="chip">Веб-аналитика</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Иркутск" data-category="Наука, образование" data-subcategory="Переводчик" data-trust="71" data-skills="Переводчик (англ.)">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=24" alt="Богданов Тимур Асланович" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Богданов Тимур Асланович</div>
+                <div class="vacancy-meta">📍 Иркутск · 30 лет · Уровень доверия 71%</div>
+                <div class="vacancy-tags"><span class="chip">Переводчик (англ.)</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Хабаровск" data-category="Спортивные клубы, фитнес, салоны красоты" data-subcategory="Массажист, косметолог" data-trust="86" data-skills="Массаж">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=26" alt="Орлова Светлана Викторовна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Орлова Светлана Викторовна</div>
+                <div class="vacancy-meta">📍 Хабаровск · 44 года · Уровень доверия 86%</div>
+                <div class="vacancy-tags"><span class="chip">Массаж</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Калининград" data-category="Сельское хозяйство" data-subcategory="Ветеринар" data-trust="94" data-skills="Ветеринария">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=27" alt="Фёдоров Алексей Дмитриевич" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Фёдоров Алексей Дмитриевич</div>
+                <div class="vacancy-meta">📍 Калининград · 61 год · Уровень доверия 94%</div>
+                <div class="vacancy-tags"><span class="chip">Ветеринария</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Ярославль" data-category="Рабочий персонал" data-subcategory="Столяр, плотник" data-trust="66" data-skills="Столярное дело">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=28" alt="Никитина Полина Романовна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Никитина Полина Романовна</div>
+                <div class="vacancy-meta">📍 Ярославль · 25 лет · Уровень доверия 66%</div>
+                <div class="vacancy-tags"><span class="chip">Столярное дело</span></div>
+              </div>
+            </div>
+          </a>
+
+
+          <a class="vacancy-card" href="person.html" data-city="Москва" data-trust="88" data-skills="Офисное администрирование" data-category="Административный персонал" data-subcategory="Офис-менеджер, ассистент">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=29" alt="Белова Инна Сергеевна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Белова Инна Сергеевна</div>
+                <div class="vacancy-meta">📍 Москва · 34 лет · Уровень доверия 88%</div>
+                <div class="vacancy-tags"><span class="chip">Офисное администрирование</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Екатеринбург" data-trust="91" data-skills="Охрана объектов" data-category="Безопасность" data-subcategory="Охранник, контролёр">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=30" alt="Гришин Олег Валентинович" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Гришин Олег Валентинович</div>
+                <div class="vacancy-meta">📍 Екатеринбург · 45 лет · Уровень доверия 91%</div>
+                <div class="vacancy-tags"><span class="chip">Охрана объектов</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Санкт-Петербург" data-trust="85" data-skills="Управление проектами" data-category="Высший и средний менеджмент" data-subcategory="Руководитель проектов">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=31" alt="Дмитриева Елена Игоревна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Дмитриева Елена Игоревна</div>
+                <div class="vacancy-meta">📍 Санкт-Петербург · 38 лет · Уровень доверия 85%</div>
+                <div class="vacancy-tags"><span class="chip">Управление проектами</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Кемерово" data-trust="77" data-skills="Горное дело" data-category="Добыча сырья" data-subcategory="Горный инженер">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=32" alt="Ерёмин Станислав Петрович" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Ерёмин Станислав Петрович</div>
+                <div class="vacancy-meta">📍 Кемерово · 41 лет · Уровень доверия 77%</div>
+                <div class="vacancy-tags"><span class="chip">Горное дело</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Москва" data-trust="93" data-skills="Домашний персонал" data-category="Домашний, обслуживающий персонал" data-subcategory="Домработница, няня">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=34" alt="Жукова Наталья Александровна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Жукова Наталья Александровна</div>
+                <div class="vacancy-meta">📍 Москва · 50 лет · Уровень доверия 93%</div>
+                <div class="vacancy-tags"><span class="chip">Домашний персонал</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Новосибирск" data-trust="80" data-skills="Снабжение" data-category="Закупки" data-subcategory="Менеджер по закупкам">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=35" alt="Зимин Кирилл Дмитриевич" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Зимин Кирилл Дмитриевич</div>
+                <div class="vacancy-meta">📍 Новосибирск · 29 лет · Уровень доверия 80%</div>
+                <div class="vacancy-tags"><span class="chip">Снабжение</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Красноярск" data-trust="96" data-skills="Медицинский уход" data-category="Медицина, фармацевтика" data-subcategory="Медсестра, фельдшер">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=36" alt="Игнатьева Оксана Романовна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Игнатьева Оксана Романовна</div>
+                <div class="vacancy-meta">📍 Красноярск · 33 лет · Уровень доверия 96%</div>
+                <div class="vacancy-tags"><span class="chip">Медицинский уход</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Воронеж" data-trust="72" data-skills="Продажи" data-category="Продажи, обслуживание клиентов" data-subcategory="Менеджер по продажам">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=37" alt="Крылов Виталий Андреевич" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Крылов Виталий Андреевич</div>
+                <div class="vacancy-meta">📍 Воронеж · 27 лет · Уровень доверия 72%</div>
+                <div class="vacancy-tags"><span class="chip">Продажи</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Уфа" data-trust="87" data-skills="Розничные продажи" data-category="Розничная торговля" data-subcategory="Продавец">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=38" alt="Лаврова Светлана Игоревна" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Лаврова Светлана Игоревна</div>
+                <div class="vacancy-meta">📍 Уфа · 44 лет · Уровень доверия 87%</div>
+                <div class="vacancy-tags"><span class="chip">Розничные продажи</span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="vacancy-card" href="person.html" data-city="Пермь" data-trust="82" data-skills="Подбор персонала" data-category="Управление персоналом, тренинги" data-subcategory="HR-менеджер">
+            <div class="card-row">
+              <img class="avatar" src="https://i.pravatar.cc/128?img=39" alt="Мельников Григорий Олегович" style="width:44px;height:44px;flex:none">
+              <div style="flex:1;min-width:0">
+                <div class="vacancy-title">Мельников Григорий Олегович</div>
+                <div class="vacancy-meta">📍 Пермь · 36 лет · Уровень доверия 82%</div>
+                <div class="vacancy-tags"><span class="chip">Подбор персонала</span></div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="empty-state" id="people-empty" hidden>Никого не нашлось по заданным фильтрам. <a href="#" id="reset-filters">Сбросить фильтры</a></div>
+      </div>
+      <div class="filter-panel">
+        <div class="section-title">Фильтр</div>
+        <div class="field">
+          <label>Специализация <span class="stat-note" title="Профессиональная область, как на hh.ru">ⓘ</span></label>
+          <select class="input" id="filter-category">
+            <option value="">Любая</option>
+            <option value="Автомобильный бизнес">Автомобильный бизнес</option>
+            <option value="Административный персонал">Административный персонал</option>
+            <option value="Безопасность">Безопасность</option>
+            <option value="Высший и средний менеджмент">Высший и средний менеджмент</option>
+            <option value="Добыча сырья">Добыча сырья</option>
+            <option value="Домашний, обслуживающий персонал">Домашний, обслуживающий персонал</option>
+            <option value="Закупки">Закупки</option>
+            <option value="Информационные технологии">Информационные технологии</option>
+            <option value="Искусство, развлечения, массмедиа">Искусство, развлечения, массмедиа</option>
+            <option value="Маркетинг, реклама, PR">Маркетинг, реклама, PR</option>
+            <option value="Медицина, фармацевтика">Медицина, фармацевтика</option>
+            <option value="Наука, образование">Наука, образование</option>
+            <option value="Продажи, обслуживание клиентов">Продажи, обслуживание клиентов</option>
+            <option value="Производство, сервисное обслуживание">Производство, сервисное обслуживание</option>
+            <option value="Рабочий персонал">Рабочий персонал</option>
+            <option value="Розничная торговля">Розничная торговля</option>
+            <option value="Сельское хозяйство">Сельское хозяйство</option>
+            <option value="Спортивные клубы, фитнес, салоны красоты">Спортивные клубы, фитнес, салоны красоты</option>
+            <option value="Стратегия, инвестиции, консалтинг">Стратегия, инвестиции, консалтинг</option>
+            <option value="Страхование">Страхование</option>
+            <option value="Строительство, недвижимость">Строительство, недвижимость</option>
+            <option value="Транспорт, логистика, перевозки">Транспорт, логистика, перевозки</option>
+            <option value="Туризм, гостиницы, рестораны">Туризм, гостиницы, рестораны</option>
+            <option value="Управление персоналом, тренинги">Управление персоналом, тренинги</option>
+            <option value="Финансы, бухгалтерия">Финансы, бухгалтерия</option>
+            <option value="Юристы">Юристы</option>
+            <option value="Другое">Другое</option>
+          </select>
+        </div>
+        <div class="field" id="subcategory-field" hidden>
+          <label>Подкатегория</label>
+          <select class="input" id="filter-subcategory">
+            <option value="">Любая</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Город <span class="stat-note" title="Показать участников только из выбранного города">ⓘ</span></label>
+          <input class="input" id="filter-city" list="city-options" placeholder="Начните вводить город">
+          <datalist id="city-options">
+            <option value="Сочи"><option value="Красноярск"><option value="Москва"><option value="Новосибирск"><option value="Санкт-Петербург"><option value="Екатеринбург"><option value="Казань"><option value="Ростов-на-Дону"><option value="Пермь"><option value="Владивосток"><option value="Воронеж"><option value="Уфа"><option value="Самара"><option value="Омск"><option value="Челябинск"><option value="Нижний Новгород"><option value="Волгоград"><option value="Краснодар"><option value="Тюмень"><option value="Иркутск"><option value="Хабаровск"><option value="Калининград"><option value="Ярославль"><option value="Кемерово">
+          </datalist>
+        </div>
+        <div class="field">
+          <label>Навыки <span class="stat-note" title="Можно выбрать несколько — начните вводить название и выберите из списка">ⓘ</span></label>
+          <input class="input" id="filter-skill-input" list="skill-options" placeholder="Например, сварка">
+          <datalist id="skill-options">
+            <option value="Электромонтаж"><option value="Кирпичная кладка"><option value="Веб-дизайн"><option value="Программирование"><option value="Сварка"><option value="Бухгалтерия"><option value="Автомеханика"><option value="Дизайн интерьера"><option value="Логистика"><option value="Флористика"><option value="Фотография"><option value="Швея"><option value="Сантехника"><option value="Юриспруденция"><option value="Плотницкие работы"><option value="Маркетинг"><option value="Пчеловодство"><option value="Кулинария"><option value="Кройка и шитьё"><option value="Веб-аналитика"><option value="Переводчик (англ.)"><option value="Массаж"><option value="Ветеринария"><option value="Столярное дело"><option value="Офисное администрирование"><option value="Охрана объектов"><option value="Управление проектами"><option value="Горное дело"><option value="Домашний персонал"><option value="Снабжение"><option value="Медицинский уход"><option value="Продажи"><option value="Розничные продажи"><option value="Подбор персонала">
+          </datalist>
+          <div class="filter-chips" id="skill-chips"></div>
+        </div>
+        <div class="field">
+          <label>Уровень доверия <span class="stat-note" title="Двусторонние отзывы после сделок, хранятся в блокчейне и неизменны">ⓘ</span></label>
+          <select class="input" id="filter-trust">
+            <option value="0">Любой</option>
+            <option value="90">От 90%</option>
+            <option value="75">От 75%</option>
+            <option value="50">От 50%</option>
+          </select>
+        </div>
+        <button class="button secondary" id="filter-reset" style="width:100%">Сбросить</button>
+      </div>
+    </div>
+    <div class="site-footer">
+      <a href="#">о сайте</a><a href="#">помощь</a><a href="#">правила</a><a href="#">разработчикам</a><a href="vacancies.html">вакансии</a>
+    </div>
+
+  </main>
+</div>
+
+<script>
+var CATEGORY_TREE = {
+  "Автомобильный бизнес": [
+    "Автосервис, автомойка",
+    "Автослесарь, автомеханик",
+    "Продажа автозапчастей",
+    "Автосалон"
+  ],
+  "Административный персонал": [
+    "Административный директор",
+    "Офис-менеджер, ассистент",
+    "Секретарь, помощник руководителя"
+  ],
+  "Безопасность": [
+    "Служба безопасности",
+    "Охранник, контролёр"
+  ],
+  "Высший и средний менеджмент": [
+    "Генеральный директор",
+    "Директор по развитию",
+    "Руководитель проектов"
+  ],
+  "Добыча сырья": [
+    "Геолог",
+    "Горный инженер",
+    "Оператор добычи"
+  ],
+  "Домашний, обслуживающий персонал": [
+    "Домработница, няня",
+    "Повар для семьи",
+    "Личный водитель"
+  ],
+  "Закупки": [
+    "Менеджер по закупкам",
+    "Специалист по тендерам"
+  ],
+  "Информационные технологии": [
+    "Программирование, Разработка",
+    "Дизайн, графика",
+    "Тестирование",
+    "Системное администрирование",
+    "Аналитика, Data Science"
+  ],
+  "Искусство, развлечения, массмедиа": [
+    "Фото, видео, звукооператоры",
+    "Народные промыслы, ремёсла",
+    "Флорист, декоратор",
+    "Журналистика, СМИ"
+  ],
+  "Маркетинг, реклама, PR": [
+    "Маркетинг",
+    "Реклама",
+    "PR, связи с общественностью",
+    "SMM"
+  ],
+  "Медицина, фармацевтика": [
+    "Врач",
+    "Медсестра, фельдшер",
+    "Фармацевт"
+  ],
+  "Наука, образование": [
+    "Преподаватель, репетитор",
+    "Научный сотрудник",
+    "Переводчик"
+  ],
+  "Продажи, обслуживание клиентов": [
+    "Менеджер по продажам",
+    "Специалист поддержки",
+    "Продавец-консультант"
+  ],
+  "Производство, сервисное обслуживание": [
+    "Инженер-технолог",
+    "Швея, закройщик",
+    "Контролёр ОТК"
+  ],
+  "Рабочий персонал": [
+    "Электромонтажник, электромонтер, техник-электрик",
+    "Бетонщик, арматурщик, каменщик",
+    "Сварщик",
+    "Слесарь, сантехник",
+    "Столяр, плотник",
+    "Кладовщик, Приемщик товаров",
+    "Разнорабочий"
+  ],
+  "Розничная торговля": [
+    "Продавец",
+    "Кассир",
+    "Директор магазина"
+  ],
+  "Сельское хозяйство": [
+    "Агроном, зоотехник",
+    "Пчеловодство, животноводство",
+    "Тракторист",
+    "Ветеринар"
+  ],
+  "Спортивные клубы, фитнес, салоны красоты": [
+    "Тренер",
+    "Мастер маникюра",
+    "Парикмахер",
+    "Массажист, косметолог"
+  ],
+  "Стратегия, инвестиции, консалтинг": [
+    "Бизнес-консультант",
+    "Инвестиционный аналитик"
+  ],
+  "Страхование": [
+    "Агент страховой",
+    "Андеррайтер"
+  ],
+  "Строительство, недвижимость": [
+    "Прораб, мастер СМР",
+    "Архитектор",
+    "Дизайнер, художник",
+    "Агент по недвижимости",
+    "Инженер строительного контроля"
+  ],
+  "Транспорт, логистика, перевозки": [
+    "Логистика, ВЭД",
+    "Водитель",
+    "Диспетчер"
+  ],
+  "Туризм, гостиницы, рестораны": [
+    "Повар, кондитер",
+    "Официант, бармен",
+    "Администратор гостиницы"
+  ],
+  "Управление персоналом, тренинги": [
+    "HR-менеджер",
+    "Бизнес-тренер"
+  ],
+  "Финансы, бухгалтерия": [
+    "Бухгалтерия",
+    "Финансовый аналитик",
+    "Кредитный специалист"
+  ],
+  "Юристы": [
+    "Юрисконсульт",
+    "Адвокат",
+    "Нотариус"
+  ],
+  "Другое": [
+    "Разное"
+  ]
+};
+
+var selectedCategory = '';
+var selectedSubcategory = '';
+var filterCategorySelect = document.getElementById('filter-category');
+var filterSubcategorySelect = document.getElementById('filter-subcategory');
+var subcategoryField = document.getElementById('subcategory-field');
+
+function populateSubcategories(cat) {
+  var subs = CATEGORY_TREE[cat] || [];
+  filterSubcategorySelect.innerHTML = '<option value="">Любая</option>' +
+    subs.map(function (s) { return '<option value="' + s + '">' + s + '</option>'; }).join('');
+  subcategoryField.hidden = subs.length === 0;
+}
+
+filterCategorySelect.addEventListener('change', function () {
+  selectedCategory = filterCategorySelect.value;
+  selectedSubcategory = '';
+  populateSubcategories(selectedCategory);
+  applyFilters();
+});
+filterSubcategorySelect.addEventListener('change', function () {
+  selectedSubcategory = filterSubcategorySelect.value;
+  applyFilters();
+});
+
+var selectedSkills = [];
+var skillOptions = Array.from(document.querySelectorAll('#skill-options option')).map(function (o) { return o.value; });
+
+function renderSkillChips() {
+  var box = document.getElementById('skill-chips');
+  box.innerHTML = selectedSkills.map(function (s, i) {
+    return '<span class="chip">' + s + ' <span class="chip-remove" data-i="' + i + '">✕</span></span>';
+  }).join('');
+  box.querySelectorAll('.chip-remove').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      selectedSkills.splice(parseInt(btn.dataset.i, 10), 1);
+      renderSkillChips();
+      applyFilters();
+    });
+  });
+}
+
+document.getElementById('filter-skill-input').addEventListener('input', function (e) {
+  var val = e.target.value.trim();
+  if (skillOptions.indexOf(val) !== -1 && selectedSkills.indexOf(val) === -1) {
+    selectedSkills.push(val);
+    e.target.value = '';
+    renderSkillChips();
+    applyFilters();
+  }
+});
+
+function applyFilters() {
+  var city = document.getElementById('filter-city').value.trim().toLowerCase();
+  var trust = parseInt(document.getElementById('filter-trust').value, 10);
+  var cards = document.querySelectorAll('#people-grid .vacancy-card');
+  var visibleCount = 0;
+  cards.forEach(function (card) {
+    var cardCity = (card.dataset.city || '').toLowerCase();
+    var cardTrust = parseInt(card.dataset.trust, 10);
+    var cardSkills = (card.dataset.skills || '').split(',').filter(Boolean);
+    var cityOk = !city || cardCity.indexOf(city) !== -1;
+    var trustOk = cardTrust >= trust;
+    var skillsOk = selectedSkills.length === 0 || selectedSkills.some(function (s) { return cardSkills.indexOf(s) !== -1; });
+    var categoryOk = !selectedCategory || card.dataset.category === selectedCategory;
+    var subcategoryOk = !selectedSubcategory || card.dataset.subcategory === selectedSubcategory;
+    var show = cityOk && trustOk && skillsOk && categoryOk && subcategoryOk;
+    card.style.display = show ? '' : 'none';
+    if (show) visibleCount++;
+  });
+  document.getElementById('people-empty').hidden = visibleCount > 0;
+  document.getElementById('people-count').textContent = visibleCount;
+}
+
+document.getElementById('filter-city').addEventListener('input', applyFilters);
+document.getElementById('filter-trust').addEventListener('change', applyFilters);
+
+function resetFilters() {
+  document.getElementById('filter-city').value = '';
+  document.getElementById('filter-trust').value = '0';
+  filterCategorySelect.value = '';
+  selectedCategory = '';
+  selectedSubcategory = '';
+  subcategoryField.hidden = true;
+  selectedSkills = [];
+  renderSkillChips();
+  applyFilters();
+}
+document.getElementById('filter-reset').addEventListener('click', resetFilters);
+document.getElementById('reset-filters').addEventListener('click', function (e) { e.preventDefault(); resetFilters(); });
+
+// Переключатель вида: списком / плиткой
+var viewGrid = document.getElementById('people-grid');
+var viewListBtn = document.getElementById('view-list-btn');
+var viewTileBtn = document.getElementById('view-tile-btn');
+viewListBtn.addEventListener('click', function () {
+  viewGrid.classList.remove('tile-mode');
+  viewListBtn.classList.add('active'); viewTileBtn.classList.remove('active');
+});
+viewTileBtn.addEventListener('click', function () {
+  viewGrid.classList.add('tile-mode');
+  viewTileBtn.classList.add('active'); viewListBtn.classList.remove('active');
+});
+</script>
+</body>
+</html>

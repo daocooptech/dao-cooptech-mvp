@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Каталог проектов — cooptech</title>
+<link rel="stylesheet" href="styles.css">
+<script>
+(function () {
+  var FALLBACK = "data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><rect width=%27100%27 height=%27100%27 fill=%27%23E3EFED%27/><circle cx=%2735%27 cy=%2734%27 r=%278%27 fill=%27%23146B64%27 opacity=%270.55%27/><path d=%27M14 78 L38 50 L54 66 L68 46 L88 78 Z%27 fill=%27%23146B64%27 opacity=%270.55%27/></svg>";
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (t && t.tagName === "IMG" && t.src !== FALLBACK && !t.dataset.imgFallback) {
+      t.dataset.imgFallback = "1";
+      t.src = FALLBACK;
+    }
+  }, true);
+})();
+</script>
+</head>
+<body>
+<div class="proto-banner">Кликабельный HTML-прототип ДАО КООПЕХ — рабочий макет UX/UI, не финальная продакшн-вёрстка</div>
+<header class="topbar">
+  <div class="topbar-left">
+    <span class="logo"><img class="logo-img" src="data:image/png;base64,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" alt="cooptech"></span>
+    <span class="platform-name">Социально-экономическая платформа</span>
+  </div>
+  <div class="topbar-right">
+    <input class="topbar-search" placeholder="Поиск по платформе...">
+    <a href="#">настройки</a>
+    <a href="login.html">выйти</a>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <nav>
+      <a href="my-page.html" class="">Моя страница</a>
+      <a href="messages.html" class="">Сообщения</a>
+      <a href="people.html" class="">Люди</a>
+      <a href="skills.html" class="">Навыки</a>
+      <a href="vacancies.html" class="">Вакансии</a>
+      <a href="resources.html" class="">Ресурсы</a>
+      <a href="projects.html" class="active">Проекты</a>
+      <a href="organizations.html" class="">Организации</a>
+    </nav>
+    <div class="ext-title">Расширения</div>
+    <nav>
+      <a href="ext-analytics.html">Аналитика</a>
+      <a href="digital-assets.html">Цифровые активы</a>
+      <a href="ext-education.html">Образование</a>
+      <a href="ext-programs.html">Целевые программы</a>
+      <a href="ext-auctions.html">Аукционы</a>
+      <a href="ext-libraries.html">Библиотеки</a>
+      <a href="ext-barter.html">Бартер</a>
+      <a href="ext-drive.html">Диск</a>
+      <a href="ext-health.html">Здоровье</a>
+      <a href="ext-events.html">Мероприятия</a>
+    </nav>
+  </aside>
+  <main class="main">
+
+    <div class="entity-tabs">
+      <a href="projects.html" class="active">Каталог проектов</a>
+      <a href="feed.html">Лента новостей</a>
+      <a href="#">Идеи</a>
+    </div>
+    <div class="search-row">
+      <input class="input" placeholder="Начните вводить имя или название">
+      <button class="button">Добавить проект</button>
+      <span class="view-toggle" style="margin-left:auto"><button id="view-tile-btn" class="active" type="button" title="Плиткой">▦</button><button id="view-list-btn" type="button" title="Списком">☰</button></span>
+    </div>
+    <div class="content-with-filter">
+      <div style="flex:1">
+        <div class="cat-section-title">Новые проекты</div>
+        <div class="ptile-grid">
+    <a class="ptile" href="project.html" data-city="Москва" data-type="Технологии и инновации" data-subcategory="Цифровое производство" data-readiness="98">
+      <div class="img-wrap">
+        <img src="images/photos/printer3d-construction.jpg" alt="Строительный 3д принтер">
+        <span class="pct-badge">98%</span>
+        <span class="loc-bar">📍 Москва</span>
+      </div>
+      <div class="pname">Строительный 3д принтер</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Пермь" data-type="Экология и природа" data-subcategory="Городское земледелие" data-readiness="91">
+      <div class="img-wrap">
+        <img src="images/photos/greenhouse.jpg" alt="Круглогодичная теплица">
+        <span class="pct-badge">91%</span>
+        <span class="loc-bar">📍 Пермь</span>
+      </div>
+      <div class="pname">Круглогодичная теплица</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Воронеж" data-type="Экология и природа" data-subcategory="Переработка отходов" data-readiness="68">
+      <div class="img-wrap">
+        <img src="images/photos/waste-sorting.jpg" alt="Раздельный сбор мусора">
+        <span class="pct-badge">68%</span>
+        <span class="loc-bar">📍 Воронеж</span>
+      </div>
+      <div class="pname">Раздельный сбор мусора</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Красноярск" data-type="Экология и природа" data-subcategory="Городское земледелие" data-readiness="74">
+      <div class="img-wrap">
+        <img src="images/photos/greenhouse.jpg" alt="Биовегетарий">
+        <span class="pct-badge">74%</span>
+        <span class="loc-bar">📍 Красноярск</span>
+      </div>
+      <div class="pname">Биовегетарий</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Санкт-Петербург" data-type="Технологии и инновации" data-subcategory="Коворкинги и мастерские" data-readiness="86">
+      <div class="img-wrap">
+        <img src="images/photos/makerspace.jpg" alt="Антикафе «FabLab»">
+        <span class="pct-badge">86%</span>
+        <span class="loc-bar">📍 Санкт-Петербург</span>
+      </div>
+      <div class="pname">Антикафе «FabLab»</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Екатеринбург" data-type="Общественные инициативы" data-subcategory="Социальные услуги" data-readiness="55">
+      <div class="img-wrap">
+        <img src="images/photos/laundromat.jpg" alt="Общественная прачечная">
+        <span class="pct-badge">55%</span>
+        <span class="loc-bar">📍 Екатеринбург</span>
+      </div>
+      <div class="pname">Общественная прачечная</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Казань" data-type="Технологии и инновации" data-subcategory="Коворкинги и мастерские" data-readiness="72">
+      <div class="img-wrap">
+        <img src="images/photos/coworking.jpg" alt="Соседский коворкинг">
+        <span class="pct-badge">72%</span>
+        <span class="loc-bar">📍 Казань</span>
+      </div>
+      <div class="pname">Соседский коворкинг</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Ростов-на-Дону" data-type="Архитектура и Урбанистика" data-subcategory="Ремонт помещений" data-readiness="63">
+      <div class="img-wrap">
+        <img src="images/photos/building-renovation.jpg" alt="Ремонт дома культуры">
+        <span class="pct-badge">63%</span>
+        <span class="loc-bar">📍 Ростов-на-Дону</span>
+      </div>
+      <div class="pname">Ремонт дома культуры</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Уфа" data-type="Архитектура и Урбанистика" data-subcategory="Жилищное строительство" data-readiness="47">
+      <div class="img-wrap">
+        <img src="images/photos/modular-house.jpg" alt="Модульные дома для многодетных семей">
+        <span class="pct-badge">47%</span>
+        <span class="loc-bar">📍 Уфа</span>
+      </div>
+      <div class="pname">Модульные дома для многодетных семей</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Краснодар" data-type="Экология и природа" data-subcategory="Возобновляемая энергетика" data-readiness="82">
+      <div class="img-wrap">
+        <img src="images/photos/solar-farm.jpg" alt="Солнечная электростанция кооператива">
+        <span class="pct-badge">82%</span>
+        <span class="loc-bar">📍 Краснодар</span>
+      </div>
+      <div class="pname">Солнечная электростанция кооператива</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Самара" data-type="Архитектура и Урбанистика" data-subcategory="Инфраструктура и мосты" data-readiness="58">
+      <div class="img-wrap">
+        <img src="images/photos/bridge-repair.jpg" alt="Ремонт моста через реку">
+        <span class="pct-badge">58%</span>
+        <span class="loc-bar">📍 Самара</span>
+      </div>
+      <div class="pname">Ремонт моста через реку</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Омск" data-type="Экология и природа" data-subcategory="Переработка отходов" data-readiness="77">
+      <div class="img-wrap">
+        <img src="images/photos/recycling-center.jpg" alt="Пункт приёма вторсырья">
+        <span class="pct-badge">77%</span>
+        <span class="loc-bar">📍 Омск</span>
+      </div>
+      <div class="pname">Пункт приёма вторсырья</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Челябинск" data-type="Общественные инициативы" data-subcategory="Городская среда" data-readiness="95">
+      <div class="img-wrap">
+        <img src="images/photos/playground.jpg" alt="Детская игровая площадка">
+        <span class="pct-badge">95%</span>
+        <span class="loc-bar">📍 Челябинск</span>
+      </div>
+      <div class="pname">Детская игровая площадка</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Нижний Новгород" data-type="Общественные инициативы" data-subcategory="Малый бизнес и кооперативы" data-readiness="66">
+      <div class="img-wrap">
+        <img src="images/photos/bakery.jpg" alt="Кооперативная пекарня">
+        <span class="pct-badge">66%</span>
+        <span class="loc-bar">📍 Нижний Новгород</span>
+      </div>
+      <div class="pname">Кооперативная пекарня</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Волгоград" data-type="Экология и природа" data-subcategory="Возобновляемая энергетика" data-readiness="39">
+      <div class="img-wrap">
+        <img src="images/photos/wind-turbine.jpg" alt="Ветропарк для малых хозяйств">
+        <span class="pct-badge">39%</span>
+        <span class="loc-bar">📍 Волгоград</span>
+      </div>
+      <div class="pname">Ветропарк для малых хозяйств</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Тюмень" data-type="Архитектура и Урбанистика" data-subcategory="Реставрация" data-readiness="71">
+      <div class="img-wrap">
+        <img src="images/photos/historic-restoration.jpg" alt="Реставрация исторического здания">
+        <span class="pct-badge">71%</span>
+        <span class="loc-bar">📍 Тюмень</span>
+      </div>
+      <div class="pname">Реставрация исторического здания</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Иркутск" data-type="Общественные инициативы" data-subcategory="Культура и досуг" data-readiness="84">
+      <div class="img-wrap">
+        <img src="images/photos/outdoor-library.jpg" alt="Библиотека под открытым небом">
+        <span class="pct-badge">84%</span>
+        <span class="loc-bar">📍 Иркутск</span>
+      </div>
+      <div class="pname">Библиотека под открытым небом</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Хабаровск" data-type="Экология и природа" data-subcategory="Переработка отходов" data-readiness="60">
+      <div class="img-wrap">
+        <img src="images/photos/plastic-recycling.jpg" alt="Мастерская по переработке пластика">
+        <span class="pct-badge">60%</span>
+        <span class="loc-bar">📍 Хабаровск</span>
+      </div>
+      <div class="pname">Мастерская по переработке пластика</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Владивосток" data-type="Архитектура и Урбанистика" data-subcategory="Инфраструктура и мосты" data-readiness="45">
+      <div class="img-wrap">
+        <img src="images/photos/pedestrian-bridge.jpg" alt="Строительство моста-пешеходника">
+        <span class="pct-badge">45%</span>
+        <span class="loc-bar">📍 Владивосток</span>
+      </div>
+      <div class="pname">Строительство моста-пешеходника</div>
+    </a>
+    <a class="ptile" href="project.html" data-city="Калининград" data-type="Технологии и инновации" data-subcategory="Коворкинги и мастерские" data-readiness="89">
+      <div class="img-wrap">
+        <img src="images/photos/tech-park.jpg" alt="Молодёжный технопарк">
+        <span class="pct-badge">89%</span>
+        <span class="loc-bar">📍 Калининград</span>
+      </div>
+      <div class="pname">Молодёжный технопарк</div>
+    </a>
+</div>
+        <div class="cat-section-title">Самые посещаемые проекты</div>
+        <div class="ptile-grid">
+    <a class="ptile" href="project.html" data-city="Москва" data-type="Строительство" data-readiness="98">
+      <div class="img-wrap">
+        <svg width="100%" height="100%" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#146B64"/>
+      <stop offset="1" stop-color="#0E4F4A"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C98A2B"/>
+      <stop offset="1" stop-color="#a86f1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="#E3EFED"/>
+  <g opacity="0.5" stroke="#146B64" stroke-width="1">
+    <line x1="60" y1="80" x2="160" y2="60"/>
+    <line x1="160" y1="60" x2="260" y2="100"/>
+    <line x1="260" y1="100" x2="340" y2="70"/>
+    <line x1="160" y1="60" x2="180" y2="160"/>
+    <line x1="260" y1="100" x2="220" y2="190"/>
+    <line x1="60" y1="80" x2="90" y2="180"/>
+    <line x1="90" y1="180" x2="220" y2="190"/>
+  </g>
+  <circle cx="60" cy="80" r="7" fill="url(#g1)"/>
+  <circle cx="160" cy="60" r="10" fill="url(#g1)"/>
+  <circle cx="260" cy="100" r="8" fill="url(#g2)"/>
+  <circle cx="340" cy="70" r="6" fill="url(#g1)"/>
+  <circle cx="180" cy="160" r="6" fill="url(#g2)"/>
+  <circle cx="220" cy="190" r="9" fill="url(#g1)"/>
+  <circle cx="90" cy="180" r="5" fill="url(#g2)"/>
+  <rect x="150" y="140" width="70" height="55" rx="3" fill="#ffffff" stroke="#146B64" stroke-width="1.5"/>
+  <polyline points="150,140 185,115 220,140" fill="none" stroke="#146B64" stroke-width="1.5"/>
+</svg>
+
+        <span class="pct-badge">98%</span>
+        <span class="loc-bar">📍 Москва</span>
+      </div>
+      <div class="pname">Строительный 3д принтер</div>
+    </a>
+    <a class="ptile" href="#" data-city="Красноярск" data-type="Экология" data-readiness="74">
+      <div class="img-wrap">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <circle cx="50" cy="40" r="17" fill="#146B64" opacity="0.5"/>
+  <path d="M14 92 C14 66 29 54 50 54 C71 54 86 66 86 92 Z" fill="#146B64" opacity="0.5"/>
+</svg>
+        <span class="pct-badge">74%</span>
+        <span class="loc-bar">📍 Красноярск</span>
+      </div>
+      <div class="pname">Биовегетарий</div>
+    </a>
+    <a class="ptile" href="#" data-city="Санкт-Петербург" data-type="Сообщество" data-readiness="86">
+      <div class="img-wrap">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <circle cx="50" cy="40" r="17" fill="#146B64" opacity="0.5"/>
+  <path d="M14 92 C14 66 29 54 50 54 C71 54 86 66 86 92 Z" fill="#146B64" opacity="0.5"/>
+</svg>
+        <span class="pct-badge">86%</span>
+        <span class="loc-bar">📍 Санкт-Петербург</span>
+      </div>
+      <div class="pname">Антикафе «FabLab»</div>
+    </a></div>
+        <div class="cat-section-title">Космос</div>
+        <div class="ptile-grid">
+    <a class="ptile" href="project.html" data-city="Москва" data-type="Строительство" data-readiness="98">
+      <div class="img-wrap">
+        <svg width="100%" height="100%" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#146B64"/>
+      <stop offset="1" stop-color="#0E4F4A"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C98A2B"/>
+      <stop offset="1" stop-color="#a86f1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="#E3EFED"/>
+  <g opacity="0.5" stroke="#146B64" stroke-width="1">
+    <line x1="60" y1="80" x2="160" y2="60"/>
+    <line x1="160" y1="60" x2="260" y2="100"/>
+    <line x1="260" y1="100" x2="340" y2="70"/>
+    <line x1="160" y1="60" x2="180" y2="160"/>
+    <line x1="260" y1="100" x2="220" y2="190"/>
+    <line x1="60" y1="80" x2="90" y2="180"/>
+    <line x1="90" y1="180" x2="220" y2="190"/>
+  </g>
+  <circle cx="60" cy="80" r="7" fill="url(#g1)"/>
+  <circle cx="160" cy="60" r="10" fill="url(#g1)"/>
+  <circle cx="260" cy="100" r="8" fill="url(#g2)"/>
+  <circle cx="340" cy="70" r="6" fill="url(#g1)"/>
+  <circle cx="180" cy="160" r="6" fill="url(#g2)"/>
+  <circle cx="220" cy="190" r="9" fill="url(#g1)"/>
+  <circle cx="90" cy="180" r="5" fill="url(#g2)"/>
+  <rect x="150" y="140" width="70" height="55" rx="3" fill="#ffffff" stroke="#146B64" stroke-width="1.5"/>
+  <polyline points="150,140 185,115 220,140" fill="none" stroke="#146B64" stroke-width="1.5"/>
+</svg>
+
+        <span class="pct-badge">98%</span>
+        <span class="loc-bar">📍 Москва</span>
+      </div>
+      <div class="pname">Строительный 3д принтер</div>
+    </a>
+    <a class="ptile" href="#" data-city="Красноярск" data-type="Экология" data-readiness="74">
+      <div class="img-wrap">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <circle cx="50" cy="40" r="17" fill="#146B64" opacity="0.5"/>
+  <path d="M14 92 C14 66 29 54 50 54 C71 54 86 66 86 92 Z" fill="#146B64" opacity="0.5"/>
+</svg>
+        <span class="pct-badge">74%</span>
+        <span class="loc-bar">📍 Красноярск</span>
+      </div>
+      <div class="pname">Биовегетарий</div>
+    </a>
+    <a class="ptile" href="#" data-city="Санкт-Петербург" data-type="Сообщество" data-readiness="86">
+      <div class="img-wrap">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <circle cx="50" cy="40" r="17" fill="#146B64" opacity="0.5"/>
+  <path d="M14 92 C14 66 29 54 50 54 C71 54 86 66 86 92 Z" fill="#146B64" opacity="0.5"/>
+</svg>
+        <span class="pct-badge">86%</span>
+        <span class="loc-bar">📍 Санкт-Петербург</span>
+      </div>
+      <div class="pname">Антикафе «FabLab»</div>
+    </a></div>
+        <div class="empty-state" id="projects-empty" hidden>Ничего не нашлось по заданным фильтрам. <a href="#" id="reset-filters">Сбросить фильтры</a></div>
+      </div>
+      <div class="filter-panel">
+        <div class="section-title">Фильтр</div>
+        <div class="field">
+          <label>Город <span class="stat-note" title="Показать проекты только из выбранного города">ⓘ</span></label>
+          <input class="input" id="filter-city" list="city-options" placeholder="Начните вводить город">
+          <datalist id="city-options">
+            <option value="Москва"><option value="Красноярск"><option value="Санкт-Петербург"><option value="Пермь"><option value="Воронеж"><option value="Екатеринбург"><option value="Казань"><option value="Ростов-на-Дону"><option value="Уфа"><option value="Краснодар"><option value="Самара"><option value="Омск"><option value="Челябинск"><option value="Нижний Новгород"><option value="Волгоград"><option value="Тюмень"><option value="Иркутск"><option value="Хабаровск"><option value="Владивосток"><option value="Калининград">
+          </datalist>
+        </div>
+        <div class="field">
+          <label>Категория <span class="stat-note" title="Как на краудфандинговых платформах (Planeta.ru)">ⓘ</span></label>
+          <select class="input" id="filter-type">
+            <option value="">Любая</option>
+            <option value="Архитектура и Урбанистика">🏛️ Архитектура и Урбанистика</option>
+            <option value="Экология и природа">🌱 Экология и природа</option>
+            <option value="Общественные инициативы">🤝 Общественные инициативы</option>
+            <option value="Технологии и инновации">💡 Технологии и инновации</option>
+          </select>
+        </div>
+        <div class="field" id="subcategory-field" hidden>
+          <label>Подкатегория</label>
+          <select class="input" id="filter-subcategory">
+            <option value="">Любая</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Готовность <span class="stat-note" title="Доля выполненных этапов проекта">ⓘ</span></label>
+          <select class="input" id="filter-readiness">
+            <option value="0">Любая</option>
+            <option value="90">От 90%</option>
+            <option value="75">От 75%</option>
+            <option value="50">От 50%</option>
+          </select>
+        </div>
+        <button class="button secondary" id="filter-reset" style="width:100%">Сбросить</button>
+      </div>
+    </div>
+    <div class="site-footer">
+      <a href="#">о сайте</a><a href="#">помощь</a><a href="#">правила</a><a href="#">разработчикам</a><a href="vacancies.html">вакансии</a>
+    </div>
+
+  </main>
+</div>
+
+<script>
+var CATEGORY_TREE = {
+  "Архитектура и Урбанистика": [
+    "Жилищное строительство",
+    "Инфраструктура и мосты",
+    "Реставрация",
+    "Ремонт помещений"
+  ],
+  "Экология и природа": [
+    "Переработка отходов",
+    "Возобновляемая энергетика",
+    "Городское земледелие"
+  ],
+  "Общественные инициативы": [
+    "Городская среда",
+    "Культура и досуг",
+    "Социальные услуги",
+    "Малый бизнес и кооперативы"
+  ],
+  "Технологии и инновации": [
+    "Цифровое производство",
+    "Коворкинги и мастерские"
+  ]
+};
+
+var selectedSubcategory = '';
+var filterTypeSelect = document.getElementById('filter-type');
+var filterSubcategorySelect = document.getElementById('filter-subcategory');
+var subcategoryField = document.getElementById('subcategory-field');
+
+function populateSubcategories(cat) {
+  var subs = CATEGORY_TREE[cat] || [];
+  filterSubcategorySelect.innerHTML = '<option value="">Любая</option>' +
+    subs.map(function (s) { return '<option value="' + s + '">' + s + '</option>'; }).join('');
+  subcategoryField.hidden = subs.length === 0;
+}
+
+filterTypeSelect.addEventListener('change', function () {
+  selectedSubcategory = '';
+  populateSubcategories(filterTypeSelect.value);
+});
+filterSubcategorySelect.addEventListener('change', function () {
+  selectedSubcategory = filterSubcategorySelect.value;
+  applyFilters();
+});
+
+function applyFilters() {
+  var city = document.getElementById('filter-city').value.trim().toLowerCase();
+  var type = document.getElementById('filter-type').value;
+  var readiness = parseInt(document.getElementById('filter-readiness').value, 10);
+  var cards = document.querySelectorAll('.content-with-filter .ptile');
+  var visibleCount = 0;
+  cards.forEach(function (card) {
+    var cardCity = (card.dataset.city || '').toLowerCase();
+    var cardReadiness = parseInt(card.dataset.readiness, 10);
+    var cityOk = !city || cardCity.indexOf(city) !== -1;
+    var typeOk = !type || card.dataset.type === type;
+    var subcategoryOk = !selectedSubcategory || card.dataset.subcategory === selectedSubcategory;
+    var readinessOk = cardReadiness >= readiness;
+    var show = cityOk && typeOk && subcategoryOk && readinessOk;
+    card.style.display = show ? '' : 'none';
+    if (show) visibleCount++;
+  });
+  document.getElementById('projects-empty').hidden = visibleCount > 0;
+}
+document.getElementById('filter-city').addEventListener('input', applyFilters);
+document.getElementById('filter-type').addEventListener('change', applyFilters);
+document.getElementById('filter-readiness').addEventListener('change', applyFilters);
+
+function resetFilters() {
+  document.getElementById('filter-city').value = '';
+  document.getElementById('filter-type').value = '';
+  selectedSubcategory = '';
+  subcategoryField.hidden = true;
+  document.getElementById('filter-readiness').value = '0';
+  applyFilters();
+}
+document.getElementById('filter-reset').addEventListener('click', resetFilters);
+document.getElementById('reset-filters').addEventListener('click', function (e) { e.preventDefault(); resetFilters(); });
+
+// Переключатель вида: плиткой / списком (сразу для всех трёх подборок)
+var viewGrids = document.querySelectorAll('.content-with-filter .ptile-grid');
+var viewListBtn = document.getElementById('view-list-btn');
+var viewTileBtn = document.getElementById('view-tile-btn');
+function ensureListMeta(grid) {
+  grid.querySelectorAll('.ptile').forEach(function (p) {
+    if (p.querySelector('.list-meta')) return;
+    var badge = p.querySelector('.pct-badge');
+    var loc = p.querySelector('.loc-bar');
+    var meta = document.createElement('div');
+    meta.className = 'list-meta';
+    meta.textContent = (badge ? badge.textContent + ' · ' : '') + (loc ? loc.textContent : '');
+    p.querySelector('.pname').insertAdjacentElement('afterend', meta);
+  });
+}
+viewListBtn.addEventListener('click', function () {
+  viewGrids.forEach(function (g) { ensureListMeta(g); g.classList.add('list-mode'); });
+  viewListBtn.classList.add('active'); viewTileBtn.classList.remove('active');
+});
+viewTileBtn.addEventListener('click', function () {
+  viewGrids.forEach(function (g) { g.classList.remove('list-mode'); });
+  viewTileBtn.classList.add('active'); viewListBtn.classList.remove('active');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Трекинг — Пельмени домашней лепки — cooptech</title>
+<link rel="stylesheet" href="styles.css">
+<script>
+(function () {
+  var FALLBACK = "data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><rect width=%27100%27 height=%27100%27 fill=%27%23E3EFED%27/><circle cx=%2735%27 cy=%2734%27 r=%278%27 fill=%27%23146B64%27 opacity=%270.55%27/><path d=%27M14 78 L38 50 L54 66 L68 46 L88 78 Z%27 fill=%27%23146B64%27 opacity=%270.55%27/></svg>";
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (t && t.tagName === "IMG" && t.src !== FALLBACK && !t.dataset.imgFallback) {
+      t.dataset.imgFallback = "1";
+      t.src = FALLBACK;
+    }
+  }, true);
+})();
+</script>
+</head>
+<body>
+<div class="proto-banner">Кликабельный HTML-прототип ДАО КООПЕХ — рабочий макет UX/UI, не финальная продакшн-вёрстка</div>
+<header class="topbar">
+  <div class="topbar-left">
+    <span class="logo"><img class="logo-img" src="data:image/png;base64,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" alt="cooptech"></span>
+    <span class="platform-name">Социально-экономическая платформа</span>
+  </div>
+  <div class="topbar-right">
+    <input class="topbar-search" placeholder="Поиск по платформе...">
+    <a href="#">настройки</a>
+    <a href="login.html">выйти</a>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <nav>
+      <a href="my-page.html" class="">Моя страница</a>
+      <a href="messages.html" class="">Сообщения</a>
+      <a href="people.html" class="">Люди</a>
+      <a href="skills.html" class="">Навыки</a>
+      <a href="vacancies.html" class="">Вакансии</a>
+      <a href="resources.html" class="active">Ресурсы</a>
+      <a href="projects.html" class="">Проекты</a>
+      <a href="organizations.html" class="">Организации</a>
+    </nav>
+    <div class="ext-title">Расширения</div>
+    <nav>
+      <a href="ext-analytics.html">Аналитика</a>
+      <a href="digital-assets.html">Цифровые активы</a>
+      <a href="ext-education.html">Образование</a>
+      <a href="ext-programs.html">Целевые программы</a>
+      <a href="ext-auctions.html">Аукционы</a>
+      <a href="ext-libraries.html">Библиотеки</a>
+      <a href="ext-barter.html">Бартер</a>
+      <a href="ext-drive.html">Диск</a>
+      <a href="ext-health.html">Здоровье</a>
+      <a href="ext-events.html">Мероприятия</a>
+    </nav>
+  </aside>
+  <main class="main">
+
+    <div class="entity-tabs">
+      <a href="resources.html">Каталог ресурсов</a>
+      <a href="resource.html">О ресурсе</a>
+      <a href="resource-tracking.html" class="active">Трекинг</a>
+      <a href="resource-buyers.html">Покупатели</a>
+      <a href="resource-reviews.html">Отзывы</a>
+    </div>
+    <div class="detail-head">
+      <div style="display:flex;gap:18px;align-items:center">
+        <div class="thumb" style="width:56px;height:56px;border-radius:14px;overflow:hidden"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+  <rect width="100" height="100" fill="#E3EFED"/>
+  <path d="M50 18 L82 34 L82 66 L50 82 L18 66 L18 34 Z" fill="none" stroke="#146B64" stroke-width="3"/>
+  <path d="M18 34 L50 50 L82 34 M50 50 L50 82" fill="none" stroke="#146B64" stroke-width="3"/>
+</svg></div>
+        <div>
+          <div class="page-title" style="margin-bottom:6px">Пельмени домашней лепки</div>
+          <span class="badge gold">Продовольственные товары</span>
+        </div>
+      </div>
+    </div>
+    <hr class="divider">
+
+    <div class="section-title">Этапы производства <span class="stat-note" title="Сетевой график этапов — в перспективе синхронизируется с ERP-системой владельца в реальном времени">ⓘ</span></div>
+    <table class="res-table">
+      <tr><th>Этап</th><th>Время</th><th>Инструкция</th><th>Результат</th></tr>
+      <tr><td class="stage-head">1. Подготовка сырья</td><td class="stage-head">67 мин</td><td></td><td></td></tr>
+      <tr><td class="stage-sub">1.1. Транспортировка</td><td>20 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+      <tr><td class="stage-sub">1.2. Чистка лука</td><td>7 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+      <tr><td class="stage-sub">1.3. Разделка</td><td>40 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+      <tr><td class="stage-head">2. Приготовление фарша</td><td class="stage-head">40 мин</td><td></td><td></td></tr>
+      <tr><td class="stage-sub">2.1. Прокрутка мяса</td><td>20 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+      <tr><td class="stage-sub">2.2. Добавление специй</td><td>12 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+      <tr><td class="stage-sub">2.3. Контроль качества фарша</td><td>8 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+      <tr><td class="stage-head">3. Замес и раскатка теста</td><td class="stage-head">60 мин</td><td></td><td></td></tr>
+      <tr><td class="stage-sub">3.1. Замес теста</td><td>25 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+      <tr><td class="stage-sub">3.2. Раскатка и нарезка</td><td>35 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+      <tr><td class="stage-head">4. Лепка и заморозка</td><td class="stage-head">50 мин</td><td></td><td></td></tr>
+      <tr><td class="stage-sub">4.1. Формовка пельменей</td><td>30 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+      <tr><td class="stage-sub">4.2. Шоковая заморозка</td><td>20 мин</td><td class="stage-sub"><a href="#">Инструкция</a><a href="#">Результат</a></td><td></td></tr>
+    </table>
+
+    <div class="section-title" style="margin-top:32px">История передачи прав собственности <span class="stat-note" title="Каждый переход права собственности на партию фиксируется неизменяемой записью — как отзывы, не может быть изменён задним числом">ⓘ</span></div>
+    <div class="track-timeline">
+
+      <div class="track-item">
+        <div class="track-date">14 июня 2026, 18:40</div>
+        <div class="track-title">Партия произведена и поставлена на учёт</div>
+        <div class="track-parties">
+          <span class="track-party"><span class="track-org" style="background:var(--gold-tint);color:#8a5f1c">ШУ</span> Кооператив «Шукты»</span>
+          <span class="track-arrow">— первичный владелец партии (340 кг)</span>
+        </div>
+        <span class="track-hash">0x8e1f4a2b…d07c</span>
+      </div>
+
+      <div class="track-item">
+        <div class="track-date">16 июня 2026, 09:15</div>
+        <div class="track-title">Передача на реализацию партнёру</div>
+        <div class="track-parties">
+          <span class="track-party"><span class="track-org" style="background:var(--gold-tint);color:#8a5f1c">ШУ</span> Кооператив «Шукты»</span>
+          <span class="track-arrow">→</span>
+          <span class="track-party"><span class="track-org" style="background:var(--gold-tint);color:#8a5f1c">МИ</span> ООО «Мириталь»</span>
+        </div>
+        <span class="track-hash">0x2c9b71e5…a44f</span>
+      </div>
+
+      <div class="track-item current">
+        <div class="track-date">2 августа 2026, 12:05</div>
+        <div class="track-title">Розничная продажа конечному покупателю <span style="font-weight:400;color:var(--slate-light)">(пример одной сделки из 128)</span></div>
+        <div class="track-parties">
+          <span class="track-party"><span class="track-org" style="background:var(--gold-tint);color:#8a5f1c">МИ</span> ООО «Мириталь»</span>
+          <span class="track-arrow">→</span>
+          <span class="track-party"><img class="track-avatar" src="https://i.pravatar.cc/64?img=13" alt="Дашкевич Данил Игоревич">Дашкевич Данил Игоревич</span>
+          <span class="track-arrow">— 2 кг</span>
+        </div>
+        <span class="track-hash">0x5aa03f18…9be2</span>
+      </div>
+
+    </div>
+    <p style="color:var(--slate-light);font-size:12px;max-width:560px;margin-top:4px">🔄 Демо-цепочка. В целевой архитектуре каждая смена владельца партии (и, при необходимости, отдельные розничные продажи) фиксируется неизменяемой записью в реестре платформы в момент сделки.</p>
+
+  </main>
+</div>
+</body>
+</html>
