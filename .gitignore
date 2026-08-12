@@ -1,9 +1,0 @@
-.claude/settings.local.json
-.claude/hooks/.vault-reminder-last
-
-# Python
-__pycache__/
-*.pyc
-
-# Secrets
-.env
