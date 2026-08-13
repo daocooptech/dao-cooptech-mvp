@@ -4,9 +4,20 @@
 <meta charset="UTF-8">
 <title>Карточка проекта — cooptech</title>
 <link rel="stylesheet" href="styles.css">
+<script>
+(function () {
+  var FALLBACK = "data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><rect width=%27100%27 height=%27100%27 fill=%27%23E3EFED%27/><circle cx=%2735%27 cy=%2734%27 r=%278%27 fill=%27%23146B64%27 opacity=%270.55%27/><path d=%27M14 78 L38 50 L54 66 L68 46 L88 78 Z%27 fill=%27%23146B64%27 opacity=%270.55%27/></svg>";
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (t && t.tagName === "IMG" && t.src !== FALLBACK && !t.dataset.imgFallback) {
+      t.dataset.imgFallback = "1";
+      t.src = FALLBACK;
+    }
+  }, true);
+})();
+</script>
 </head>
 <body>
-<div class="proto-banner">Кликабельный HTML-прототип ДАО КООПЕХ — рабочий макет UX/UI, не финальная продакшн-вёрстка</div>
 <header class="topbar">
   <div class="topbar-left">
     <span class="logo"><img class="logo-img" src="data:image/png;base64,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" alt="cooptech"></span>
@@ -49,75 +60,60 @@
     <div class="entity-tabs">
       <a href="projects.html">Каталог проектов</a>
       <a href="project.html" class="active">О проекте</a>
-      <a href="feed.html">Лента</a>
-      <a href="people.html">Участники</a>
-      <a href="#">Предложения</a>
-      <a href="messages.html">Чат</a>
+      <a href="project-feed.html">Лента</a>
+      <a href="project-members.html">Участники</a>
+      <a href="project-proposals.html">Предложения</a>
+      <a href="project-chat.html">Чат</a>
     </div>
     <div class="search-row">
       <input class="input" placeholder="Начните вводить имя или название">
       <button class="button">Добавить проект</button>
     </div>
-    <div class="detail-head">
-      <div style="flex:1"></div>
-      <div class="page-title" style="margin:0;text-align:center;flex:2">Строительный 3д принтер. Печать бетоном.</div>
-      <div class="action-stack" style="flex:1">
-        <button class="button">Принять участие</button>
-        <button class="button secondary">Подписаться на новости</button>
+    <div style="display:flex;gap:24px;align-items:flex-start">
+    <div style="flex:1;min-width:0">
+    <div class="detail-head" style="align-items:stretch">
+      <div class="res-gallery" style="margin:0;flex:0 0 340px">
+        <div class="gallery-main"><img id="gallery-main-img" src="images/photos/printer3d-construction.jpg" alt="Строительный 3д принтер"></div>
+        <div class="gallery-thumbs">
+          <img src="images/photos/printer3d-construction.jpg" alt="" class="active">
+          <img src="images/photos/printer3d-arm.jpg" alt="">
+          <img src="images/photos/printer3d-nozzle.jpg" alt="">
+        </div>
+      </div>
+      <div style="flex:1">
+        <div class="page-title" style="margin-bottom:6px">Строительный 3д принтер. Печать бетоном.</div>
+        <span class="badge gold">Кооперативный проект</span>
+        <div style="display:flex;gap:12px;align-items:center;margin-top:20px">
+          <a href="person.html" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit">
+            <img class="avatar" src="https://i.pravatar.cc/128?img=13" alt="Дашкевич Данил Игоревич" style="width:68px;height:68px">
+            <div style="font-weight:600;font-size:12px;color:var(--ink)">Дашкевич Данил Игоревич</div>
+          </a>
+        </div>
+        <div class="ring-stat" style="margin-top:20px">
+          <svg width="46" height="46" viewBox="0 0 46 46">
+            <circle cx="23.0" cy="23.0" r="19.0" fill="none" stroke="var(--line)" stroke-width="5"/>
+            <circle cx="23.0" cy="23.0" r="19.0" fill="none" stroke="var(--teal)" stroke-width="5"
+              stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="13.1"
+              transform="rotate(-90 23.0 23.0)"/>
+          </svg>
+          <div><div class="ring-value">89%</div><div class="ring-label">Готовность</div></div>
+        </div>
       </div>
     </div>
-    <div class="split">
-      <div class="illustration"><svg width="100%" height="100%" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#146B64"/>
-      <stop offset="1" stop-color="#0E4F4A"/>
-    </linearGradient>
-    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#C98A2B"/>
-      <stop offset="1" stop-color="#a86f1e"/>
-    </linearGradient>
-  </defs>
-  <rect width="400" height="260" fill="#E3EFED"/>
-  <g opacity="0.5" stroke="#146B64" stroke-width="1">
-    <line x1="60" y1="80" x2="160" y2="60"/>
-    <line x1="160" y1="60" x2="260" y2="100"/>
-    <line x1="260" y1="100" x2="340" y2="70"/>
-    <line x1="160" y1="60" x2="180" y2="160"/>
-    <line x1="260" y1="100" x2="220" y2="190"/>
-    <line x1="60" y1="80" x2="90" y2="180"/>
-    <line x1="90" y1="180" x2="220" y2="190"/>
-  </g>
-  <circle cx="60" cy="80" r="7" fill="url(#g1)"/>
-  <circle cx="160" cy="60" r="10" fill="url(#g1)"/>
-  <circle cx="260" cy="100" r="8" fill="url(#g2)"/>
-  <circle cx="340" cy="70" r="6" fill="url(#g1)"/>
-  <circle cx="180" cy="160" r="6" fill="url(#g2)"/>
-  <circle cx="220" cy="190" r="9" fill="url(#g1)"/>
-  <circle cx="90" cy="180" r="5" fill="url(#g2)"/>
-  <rect x="150" y="140" width="70" height="55" rx="3" fill="#ffffff" stroke="#146B64" stroke-width="1.5"/>
-  <polyline points="150,140 185,115 220,140" fill="none" stroke="#146B64" stroke-width="1.5"/>
-</svg>
-</div>
-      <div class="info">
-        <div class="ring-stat">
-      <svg width="46" height="46" viewBox="0 0 46 46">
-        <circle cx="23.0" cy="23.0" r="19.0" fill="none" stroke="var(--line)" stroke-width="5"/>
-        <circle cx="23.0" cy="23.0" r="19.0" fill="none" stroke="var(--teal)" stroke-width="5"
-          stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="2.4"
-          transform="rotate(-90 23.0 23.0)"/>
-      </svg>
-      <div><div class="ring-value">98%</div><div class="ring-label">Готовность</div></div>
-    </div>
-        <div class="section-title" style="margin-top:18px">Описание</div>
-        <p style="color:var(--slate);margin:0">Мы разрабатываем 3D-принтер для печати бетоном доступного малоэтажного жилья.</p>
-      </div>
-    </div>
+    <hr class="divider">
+
+    <div class="section-title">Описание</div>
+    <p style="color:var(--slate);max-width:560px">Мы разрабатываем 3D-принтер для печати бетоном доступного малоэтажного жилья.</p>
+
     <div class="section-title">Для чего это?</div>
     <p style="max-width:760px;color:var(--slate)">Чтобы отрабатывать технические решения, которые потом будут использоваться при создании большого 3D-принтера, которым можно будет печатать одно-двухэтажное жильё и хозяйственные постройки. Браться сразу за создание крупногабаритной установки (а она должна иметь область печати хотя бы 10×6×6 метров), не понимая толком, как её делать — дорого и неразумно.</p>
     <hr class="divider">
 
-    
+    <div class="section-title">Участие в проекте</div>
+    <div style="font-weight:600;font-size:14px;margin-bottom:6px;color:var(--ink)">Вносите долю не только деньгами</div>
+    <p style="color:var(--slate);max-width:680px;margin-top:0">В проект можно войти разными формами вклада — деньгами, физическим или умственным трудом, материальными и нематериальными активами, цифровыми финансовыми активами и другими ресурсами, какие у вас есть. Какая доля/пай полагается за конкретный вклад — указано в списках ниже.</p>
+
+
     <div class="section-title">Необходимые материальные ресурсы</div>
     <div class="res-list" style="margin-bottom:22px">
       <div class="res-list-head"><div style="width:26px"></div><div style="flex:1">Ресурс</div><div style="width:110px">Кол-во</div><div style="width:110px">Стоимость</div><div style="width:110px">Доля/Пай</div><div style="width:110px"></div></div>
@@ -127,7 +123,7 @@
         <div class="res-name">Двигатель асинхронный</div>
         <div class="res-col">4 шт.</div>
         <div class="res-col strong">150 000 руб.</div>
-        <div class="res-col strong">15%</div>
+        <div class="res-col strong">10.34%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -135,7 +131,7 @@
         <div class="res-name">Стальной профиль 40x80</div>
         <div class="res-col">95 м.</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">5%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -143,7 +139,7 @@
         <div class="res-name">Концевик</div>
         <div class="res-col">32 шт.</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">5%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -151,7 +147,7 @@
         <div class="res-name">Болт 24 мм</div>
         <div class="res-col">32 шт.</div>
         <div class="res-col strong">200 000 руб.</div>
-        <div class="res-col strong">20%</div>
+        <div class="res-col strong">13.79%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -159,7 +155,7 @@
         <div class="res-name">Гайка 24 мм</div>
         <div class="res-col">32 шт.</div>
         <div class="res-col strong">100 000 руб.</div>
-        <div class="res-col strong">10%</div>
+        <div class="res-col strong">6.90%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -167,7 +163,7 @@
         <div class="res-name">Цемент</div>
         <div class="res-col">50 тонн</div>
         <div class="res-col strong">500 000 руб.</div>
-        <div class="res-col strong">50%</div>
+        <div class="res-col strong">34.47%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
     </div>
@@ -181,7 +177,7 @@
         <div class="res-name">Инженер технолог</div>
         <div class="res-col">4*</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">50%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -189,7 +185,7 @@
         <div class="res-name">Конструктор</div>
         <div class="res-col">3*</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">5%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -197,7 +193,7 @@
         <div class="res-name">Уборка</div>
         <div class="res-col">3*</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">5%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -205,7 +201,7 @@
         <div class="res-name">Программирование ЧПУ</div>
         <div class="res-col">4*</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">5%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
     </div>
@@ -219,7 +215,7 @@
         <div class="res-name">3D модель дома</div>
         <div class="res-col">—</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">5%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -227,7 +223,7 @@
         <div class="res-name">Чертёж 3D принтера</div>
         <div class="res-col">—</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">5%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
     </div>
@@ -241,7 +237,7 @@
         <div class="res-name">Гос. пошлина</div>
         <div class="res-col">—</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">5%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
       <div class="res-row">
@@ -249,7 +245,7 @@
         <div class="res-name">Электроэнергия</div>
         <div class="res-col">—</div>
         <div class="res-col strong">50 000 руб.</div>
-        <div class="res-col strong">5%</div>
+        <div class="res-col strong">3.45%</div>
         <button class="button secondary" style="padding:5px 14px;font-size:12px">Участвовать</button>
       </div>
     </div>
@@ -292,7 +288,7 @@
     <circle cx="600" cy="95" r="16" fill="#14171A"/><text x="600" y="99" text-anchor="middle" fill="#fff">8</text>
   </g>
 </svg></div>
-    <div class="card" style="padding:6px 14px"><div class="task-phase"><span>1. Подготовка площадки</span><span>36 дней</span></div><div class="task-sub"><span>1.1. Котлован</span><span style="display:flex;align-items:center;gap:18px"><span>20 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-sub"><span>1.2. Сваи</span><span style="display:flex;align-items:center;gap:18px"><span>12 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-sub"><span>1.3. Стяжка</span><span style="display:flex;align-items:center;gap:18px"><span>4 дня</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-phase"><span>2. Сборка каркаса принтера</span><span>28 дней</span></div><div class="task-sub"><span>2.1. Разметка заготовок</span><span style="display:flex;align-items:center;gap:18px"><span>20 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-sub"><span>2.2. Раскрой металла</span><span style="display:flex;align-items:center;gap:18px"><span>12 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div><div class="task-sub"><span>2.3. Сварка каркаса</span><span style="display:flex;align-items:center;gap:18px"><span>4 дня</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span></span></div></div>
+    <div class="card" style="padding:6px 14px"><div class="task-phase"><span>1. Подготовка площадки</span><span>36 дней</span></div><div class="task-sub"><span>1.1. Котлован</span><span style="display:flex;align-items:center;gap:18px"><span>20 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span><button class="button secondary" style="padding:4px 12px;font-size:11.5px;margin-left:4px">Выполнить задание</button></span></div><div class="task-sub"><span>1.2. Сваи</span><span style="display:flex;align-items:center;gap:18px"><span>12 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span><button class="button secondary" style="padding:4px 12px;font-size:11.5px;margin-left:4px">Выполнить задание</button></span></div><div class="task-sub"><span>1.3. Стяжка</span><span style="display:flex;align-items:center;gap:18px"><span>4 дня</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span><button class="button secondary" style="padding:4px 12px;font-size:11.5px;margin-left:4px">Выполнить задание</button></span></div><div class="task-phase"><span>2. Сборка каркаса принтера</span><span>28 дней</span></div><div class="task-sub"><span>2.1. Разметка заготовок</span><span style="display:flex;align-items:center;gap:18px"><span>20 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span><button class="button secondary" style="padding:4px 12px;font-size:11.5px;margin-left:4px">Выполнить задание</button></span></div><div class="task-sub"><span>2.2. Раскрой металла</span><span style="display:flex;align-items:center;gap:18px"><span>12 дней</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span><button class="button secondary" style="padding:4px 12px;font-size:11.5px;margin-left:4px">Выполнить задание</button></span></div><div class="task-sub"><span>2.3. Сварка каркаса</span><span style="display:flex;align-items:center;gap:18px"><span>4 дня</span><span class="sub-links"><a href="#">Инструкция</a><a href="#">Результат</a></span><button class="button secondary" style="padding:4px 12px;font-size:11.5px;margin-left:4px">Выполнить задание</button></span></div></div>
 
     <hr class="divider">
     <div class="section-title">Выпускаемая продукция</div>
@@ -323,11 +319,33 @@
     <div class="section-title">Участники</div>
     <a class="chip" href="person.html">Дашкевич Данил Игоревич</a><span class="chip">Иванова Мария</span>
     <hr class="divider">
-    <div class="section-title">Условия участия</div>
-    <div style="color:var(--slate)"><label><input type="checkbox"> Выплаты дивидендов</label></div>
-    <div style="color:var(--slate)"><label><input type="checkbox"> Пай в кооперативе</label></div>
-    <div style="color:var(--slate)"><label><input type="checkbox"> Алгоритм распределения ресурсов по Чартаеву</label></div>
-    <div style="color:var(--slate)"><label><input type="checkbox"> Алгоритм распределения ресурсов «Компас» (Водянов)</label></div>
+    <div class="section-title">Экономическая модель</div>
+    <p style="color:var(--slate);max-width:760px">«Компас» — организационно-экономическая система, разработанная в 1982 году инженером Валерием Водяновым на строительстве Калининской АЭС. Её ядро — «бизнес-паспорт» каждого участника: документ, в котором он фиксирует, что и для кого делает, и кто в свою очередь работает по его заказу. На этой основе строится открытый для всех участников рейтинг вклада за период. Переменная часть общего фонда распределялась не директивно начальством, а самим коллективом по этим взаимным оценкам: в первых внедрениях так распределялось 5% фонда оплаты труда, затем доля росла по мере доверия к системе. Название точное — «Компас» не фиксирует распределение раз и навсегда, а даёт коллективу постоянный ориентир, который приходится сверять заново на каждом отрезке работы.</p>
+    <p style="color:var(--slate);max-width:760px">В проекте «Строительный 3D-принтер» логика «Компаса» работает так же. На старте доли участников считаются один раз — как денежная оценка вклада по четырём таблицам ресурсов (материальные, трудовые, интеллектуальные, финансовые), в сумме дающая 100%. Но этот расчёт — не окончательный приговор, а первая точка на курсе. Раз в квартал происходит «сверка курса»: доли пересчитываются исходя из фактического вклада за прошедший период — кто реально поставил материалы, отработал часы, предоставил документацию или права на неё, довнёс средства, — а не из того, что было заявлено при входе в проект. Это не даёт разовому крупному вкладу навсегда зафиксировать долю участника, даже если дальше он перестал участвовать в проекте, и наоборот — позволяет вырасти доле того, кто наращивает реальное участие.</p>
+    <p style="color:var(--slate);max-width:760px">После запуска производства доход от 3D-принтера распределяется не напрямую по паю: часть выручки сначала уходит в неделимый фонд кооператива — на ремонт, развитие и воспроизводство самого принтера и общей инфраструктуры; это имущество остаётся коллективным и не становится личной собственностью отдельных пайщиков. Раздел «Выплаты дивидендов» отражает то, что остаётся после отчислений в неделимый фонд, и делится между участниками пропорционально их текущей, пересчитанной по «Компасу» доле — выплата привязана не к разовому вложению, а к длящемуся участию. Команда выбрала «Компас», а не модель Чартаева, из-за проектного, а не постоянного характера кооператива: модель Чартаева рассчитана на слияние труда и капитала в единый пожизненный паевой лист внутри устойчивого предприятия (как в колхозе «Обновление»), тогда как «Компас» изначально устроен как механизм периодической навигации по вкладу — это лучше подходит команде, чей состав и интенсивность работы меняются по ходу проекта, от сборки принтера до выхода на производство. При этом право голоса в решениях кооператива от размера доли не зависит: один участник — один голос, независимо от величины его пая.</p>
+
+    </div>
+    <div style="flex:0 0 220px;position:sticky;top:76px">
+      <div class="action-stack">
+        <button class="button">Принять участие</button>
+        <button class="button secondary">Подписаться на новости</button>
+      </div>
+    </div>
+    </div>
+
+    <script>
+    (function () {
+      var thumbs = document.querySelectorAll('.gallery-thumbs img');
+      var mainImg = document.getElementById('gallery-main-img');
+      thumbs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          mainImg.src = t.src;
+          thumbs.forEach(function (o) { o.classList.remove('active'); });
+          t.classList.add('active');
+        });
+      });
+    })();
+    </script>
 
   </main>
 </div>

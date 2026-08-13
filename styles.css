@@ -177,6 +177,8 @@ a:hover { color: var(--teal-dark); text-decoration: underline; }
 .button:hover { background: var(--teal-dark); text-decoration: none; }
 .button.secondary { background: transparent; color: var(--teal-dark); border: 1.5px solid var(--teal); padding: 8.5px 18px; }
 .button.secondary:hover { background: var(--teal-tint); }
+#fav-toggle.active { background: var(--ink); color: var(--white); border-color: var(--ink); }
+#fav-toggle.active:hover { background: var(--ink-2); }
 .button.ghost { background: transparent; color: var(--slate); border: 1px solid var(--line); padding: 8.5px 18px; }
 
 .input {
@@ -382,15 +384,6 @@ img.avatar { object-fit: cover; display: block; background: var(--paper); }
 .crumb { color: var(--slate); font-size: 12.5px; margin-bottom: 18px; }
 .crumb a { color: var(--slate); }
 .crumb a:hover { color: var(--teal); }
-
-.proto-banner {
-  background: var(--gold-tint);
-  border-bottom: 1px solid #e7cf9e;
-  color: #7a5416;
-  font-size: 12px;
-  padding: 8px 20px;
-  text-align: center;
-}
 
 /* Entity detail page: tabs + action stack + split layout */
 .entity-tabs {
