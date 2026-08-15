@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Каталог ресурсов — cooptech</title>
+<link rel="stylesheet" href="styles.css">
+<script>
+(function () {
+  var FALLBACK = "data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><rect width=%27100%27 height=%27100%27 fill=%27%23E3EFED%27/><circle cx=%2735%27 cy=%2734%27 r=%278%27 fill=%27%23146B64%27 opacity=%270.55%27/><path d=%27M14 78 L38 50 L54 66 L68 46 L88 78 Z%27 fill=%27%23146B64%27 opacity=%270.55%27/></svg>";
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (t && t.tagName === "IMG" && t.src !== FALLBACK && !t.dataset.imgFallback) {
+      t.dataset.imgFallback = "1";
+      t.src = FALLBACK;
+    }
+  }, true);
+})();
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <span class="logo"><img class="logo-img" src="data:image/png;base64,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" alt="cooptech"></span>
+    <span class="platform-name">Социально-экономическая платформа</span>
+  </div>
+  <div class="topbar-right">
+    <input class="topbar-search" placeholder="Поиск по платформе...">
+    <a href="#">настройки</a>
+    <a href="login.html">выйти</a>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <nav>
+      <a href="my-page.html" class="">Моя страница</a>
+      <a href="messages.html" class="">Сообщения</a>
+      <a href="people.html" class="">Люди</a>
+      <a href="skills.html" class="">Навыки</a>
+      <a href="vacancies.html" class="">Вакансии</a>
+      <a href="resources.html" class="active">Ресурсы</a>
+      <a href="projects.html" class="">Проекты</a>
+      <a href="organizations.html" class="">Организации</a>
+    </nav>
+    <div class="ext-title">Расширения</div>
+    <nav>
+      <a href="ext-analytics.html">Аналитика</a>
+      <a href="digital-assets.html">Цифровые активы</a>
+      <a href="wallet.html">Кошелёк</a>
+      <a href="ext-education.html">Образование</a>
+      <a href="ext-programs.html">Целевые программы</a>
+      <a href="ext-auctions.html">Аукционы</a>
+      <a href="ext-libraries.html">Библиотеки</a>
+      <a href="ext-barter.html">Бартер</a>
+      <a href="ext-drive.html">Диск</a>
+      <a href="ext-health.html">Здоровье</a>
+      <a href="ext-events.html">Мероприятия</a>
+    </nav>
+  </aside>
+  <main class="main">
+
+    <div class="entity-tabs">
+      <a href="resources.html" class="active">Каталог ресурсов</a>
+    </div>
+    <div class="search-row">
+      <input class="input" placeholder="Начните вводить имя или название">
+      <button class="button" type="button" id="add-resource-btn">Добавить ресурс</button>
+      <span class="view-toggle" style="margin-left:auto"><button id="view-tile-btn" class="active" type="button" title="Плиткой">▦</button><button id="view-list-btn" type="button" title="Списком">☰</button></span>
+    </div>
+    <div class="content-with-filter">
+      <div style="flex:1">
+      <div id="resources-home"></div>
+      <div id="resources-flat" hidden>
+      <div class="cat-section-title"><span id="flat-section-title">Все ресурсы</span> <a href="resources.html" class="cat-back-link">← ко всем категориям</a></div><div class="ptile-grid" id="resources-grid">
+    <a class="ptile" href="resource.html" data-city="Тюмень" data-type="Материальный" data-methods="Продажа,Обмен,Безвозмездно,Участие в проекте" data-category="Продовольственные товары" data-subcategory="Мясная и молочная продукция">
+      <div class="img-wrap">
+        <img src="images/photos/pelmeni.jpg" alt="Пельмени домашней лепки">
+        <span class="pct-badge">кг</span>
+        <span class="loc-bar">📍 Тюмень</span>
+      </div>
+      <div class="price-line">от 450 ₽/кг</div>
+      <div class="pname">Пельмени домашней лепки</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Красноярск" data-type="Материальный" data-methods="Продажа,Обмен" data-category="Для дома и дачи" data-subcategory="Ремонт и стройматериалы">
+      <div class="img-wrap">
+        <img src="images/photos/cement-bag.jpg" alt="Цемент">
+        <span class="pct-badge">тонн</span>
+        <span class="loc-bar">📍 Красноярск</span>
+      </div>
+      <div class="price-line">от 380 ₽/тонна</div>
+      <div class="pname">Цемент</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Москва" data-type="Материальный" data-methods="Продажа,Обмен,Рассрочка" data-category="Для дома и дачи" data-subcategory="Ремонт и стройматериалы">
+      <div class="img-wrap">
+        <img src="images/photos/timber-beam.jpg" alt="Брус 20×20">
+        <span class="pct-badge">м.</span>
+        <span class="loc-bar">📍 Москва</span>
+      </div>
+      <div class="price-line">от 620 ₽/м.</div>
+      <div class="pname">Брус 20×20</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Москва" data-type="Материальный" data-methods="Продажа,Обмен" data-category="Для дома и дачи" data-subcategory="Ремонт и стройматериалы">
+      <div class="img-wrap">
+        <img src="images/photos/rebar-steel.jpg" alt="Арматура А1-8">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Москва</span>
+      </div>
+      <div class="price-line">от 58 ₽/шт.</div>
+      <div class="pname">Арматура А1-8</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Красноярск" data-type="Оборудование" data-methods="Аренда,Безвозмездно" data-category="Бизнес и оборудование" data-subcategory="Оборудование для бизнеса">
+      <div class="img-wrap">
+        <img src="images/photos/concrete-mixer.jpg" alt="Бетономешалка">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Красноярск</span>
+      </div>
+      <div class="price-line">от 1 800 ₽/сутки</div>
+      <div class="pname">Бетономешалка</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Сочи" data-type="Финансовый" data-methods="Участие в проекте" data-category="Бизнес и оборудование" data-subcategory="Финансирование">
+      <div class="img-wrap">
+        <img src="images/photos/finance-money.jpg" alt="Микрозайм на закупку материалов">
+        <span class="pct-badge">₽</span>
+        <span class="loc-bar">📍 Сочи</span>
+      </div>
+      <div class="price-line">до 500 000 ₽</div>
+      <div class="pname">Микрозайм на закупку материалов</div>
+    </a>    <a class="ptile" href="resource.html" data-city="Новосибирск" data-type="Оборудование" data-methods="Аренда,Лизинг" data-category="Транспорт" data-subcategory="Грузовики и спецтехника">
+      <div class="img-wrap">
+        <img src="images/photos/excavator.jpg" alt="Экскаватор-погрузчик">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Новосибирск</span>
+      </div>
+      <div class="price-line">от 12 000 ₽/сутки</div>
+      <div class="pname">Экскаватор-погрузчик</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Екатеринбург" data-type="Материальный" data-methods="Продажа,Обмен" data-category="Для дома и дачи" data-subcategory="Ремонт и стройматериалы">
+      <div class="img-wrap">
+        <img src="images/photos/wood-planks.jpg" alt="Доски обрезные 40×150">
+        <span class="pct-badge">м³</span>
+        <span class="loc-bar">📍 Екатеринбург</span>
+      </div>
+      <div class="price-line">от 890 ₽/м³</div>
+      <div class="pname">Доски обрезные 40×150</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Казань" data-type="Оборудование" data-methods="Аренда,Продажа" data-category="Бизнес и оборудование" data-subcategory="Оборудование для бизнеса">
+      <div class="img-wrap">
+        <img src="images/photos/welding-machine.jpg" alt="Сварочный аппарат инверторный">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Казань</span>
+      </div>
+      <div class="price-line">от 14 500 ₽</div>
+      <div class="pname">Сварочный аппарат инверторный</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Ростов-на-Дону" data-type="Материальный" data-methods="Продажа,Рассрочка" data-category="Для дома и дачи" data-subcategory="Ремонт и стройматериалы">
+      <div class="img-wrap">
+        <img src="images/photos/brick-stack.jpg" alt="Кирпич керамический М150">
+        <span class="pct-badge">тыс.шт.</span>
+        <span class="loc-bar">📍 Ростов-на-Дону</span>
+      </div>
+      <div class="price-line">от 11 ₽/шт.</div>
+      <div class="pname">Кирпич керамический М150</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Пермь" data-type="Финансовый" data-methods="Участие в проекте" data-category="Бизнес и оборудование" data-subcategory="Финансирование">
+      <div class="img-wrap">
+        <img src="images/photos/craft-workshop.jpg" alt="Грант на развитие ремесленного цеха">
+        <span class="pct-badge">₽</span>
+        <span class="loc-bar">📍 Пермь</span>
+      </div>
+      <div class="price-line">до 300 000 ₽</div>
+      <div class="pname">Грант на развитие ремесленного цеха</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Уфа" data-type="Материальный" data-methods="Продажа" data-category="Для дома и дачи" data-subcategory="Ремонт и стройматериалы">
+      <div class="img-wrap">
+        <img src="images/photos/concrete-truck.jpg" alt="Бетон товарный М300">
+        <span class="pct-badge">м³</span>
+        <span class="loc-bar">📍 Уфа</span>
+      </div>
+      <div class="price-line">от 4 900 ₽/м³</div>
+      <div class="pname">Бетон товарный М300</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Самара" data-type="Оборудование" data-methods="Аренда,Безвозмездно" data-category="Бизнес и оборудование" data-subcategory="Оборудование для бизнеса">
+      <div class="img-wrap">
+        <img src="images/photos/scaffolding.jpg" alt="Строительные леса">
+        <span class="pct-badge">компл.</span>
+        <span class="loc-bar">📍 Самара</span>
+      </div>
+      <div class="price-line">от 350 ₽/сутки</div>
+      <div class="pname">Строительные леса</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Омск" data-type="Материальный" data-methods="Продажа,Обмен" data-category="Для дома и дачи" data-subcategory="Ремонт и стройматериалы">
+      <div class="img-wrap">
+        <img src="images/photos/mineral-wool.jpg" alt="Утеплитель минеральная вата">
+        <span class="pct-badge">м²</span>
+        <span class="loc-bar">📍 Омск</span>
+      </div>
+      <div class="price-line">от 620 ₽/м²</div>
+      <div class="pname">Утеплитель минеральная вата</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Челябинск" data-type="Финансовый" data-methods="Участие в проекте" data-category="Бизнес и оборудование" data-subcategory="Финансирование">
+      <div class="img-wrap">
+        <img src="images/photos/finance-money.jpg" alt="Кредитная линия для малого бизнеса">
+        <span class="pct-badge">₽</span>
+        <span class="loc-bar">📍 Челябинск</span>
+      </div>
+      <div class="price-line">до 2 млн ₽</div>
+      <div class="pname">Кредитная линия для малого бизнеса</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Нижний Новгород" data-type="Оборудование" data-methods="Аренда,Безвозмездно" data-category="Бизнес и оборудование" data-subcategory="Оборудование для бизнеса">
+      <div class="img-wrap">
+        <img src="images/photos/diesel-generator.jpg" alt="Генератор дизельный 10кВт">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Нижний Новгород</span>
+      </div>
+      <div class="price-line">от 2 500 ₽/сутки</div>
+      <div class="pname">Генератор дизельный 10кВт</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Волгоград" data-type="Материальный" data-methods="Продажа,Обмен" data-category="Для дома и дачи" data-subcategory="Ремонт и стройматериалы">
+      <div class="img-wrap">
+        <img src="images/photos/metal-roof.jpg" alt="Металлочерепица">
+        <span class="pct-badge">м²</span>
+        <span class="loc-bar">📍 Волгоград</span>
+      </div>
+      <div class="price-line">от 450 ₽/м²</div>
+      <div class="pname">Металлочерепица</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Краснодар" data-type="Оборудование" data-methods="Аренда,Лизинг" data-category="Бизнес и оборудование" data-subcategory="Оборудование для бизнеса">
+      <div class="img-wrap">
+        <img src="images/photos/concrete-mixer.jpg" alt="Бетономешалка передвижная">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Краснодар</span>
+      </div>
+      <div class="price-line">от 1 600 ₽/сутки</div>
+      <div class="pname">Бетономешалка передвижная</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Тюмень" data-type="Финансовый" data-methods="Участие в проекте" data-category="Бизнес и оборудование" data-subcategory="Финансирование">
+      <div class="img-wrap">
+        <img src="images/photos/warehouse.jpg" alt="Инвестиции в кооперативный склад">
+        <span class="pct-badge">₽</span>
+        <span class="loc-bar">📍 Тюмень</span>
+      </div>
+      <div class="price-line">до 5 млн ₽</div>
+      <div class="pname">Инвестиции в кооперативный склад</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Иркутск" data-type="Материальный" data-methods="Продажа,Рассрочка" data-category="Для дома и дачи" data-subcategory="Ремонт и стройматериалы">
+      <div class="img-wrap">
+        <img src="images/photos/rebar-steel.jpg" alt="Профильная труба стальная">
+        <span class="pct-badge">м.</span>
+        <span class="loc-bar">📍 Иркутск</span>
+      </div>
+      <div class="price-line">от 210 ₽/м.</div>
+      <div class="pname">Профильная труба стальная</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Волгоград" data-type="Материальный" data-methods="Продажа" data-category="Недвижимость" data-subcategory="Гаражи и машиноместа">
+      <div class="img-wrap">
+        <img src="images/photos/garage-building.jpg" alt="Гараж на продажу">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Волгоград</span>
+      </div>
+      <div class="price-line">от 350 000 ₽</div>
+      <div class="pname">Гараж на продажу</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Пермь" data-type="Материальный" data-methods="Аренда" data-category="Недвижимость" data-subcategory="Склады и коммерческая недвижимость">
+      <div class="img-wrap">
+        <img src="images/photos/warehouse.jpg" alt="Складское помещение 200 м² в аренду">
+        <span class="pct-badge">м²</span>
+        <span class="loc-bar">📍 Пермь</span>
+      </div>
+      <div class="price-line">от 45 000 ₽/мес</div>
+      <div class="pname">Складское помещение 200 м² в аренду</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Москва" data-type="Оборудование" data-methods="Аренда,Продажа" data-category="Электроника" data-subcategory="Ноутбуки и компьютеры">
+      <div class="img-wrap">
+        <img src="images/photos/laptop-desk.jpg" alt="Ноутбук для удалённой работы">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Москва</span>
+      </div>
+      <div class="price-line">от 1 500 ₽/сутки</div>
+      <div class="pname">Ноутбук для удалённой работы</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Екатеринбург" data-type="Оборудование" data-methods="Продажа,Рассрочка" data-category="Электроника" data-subcategory="Видео и аудио">
+      <div class="img-wrap">
+        <img src="images/photos/cctv-camera.jpg" alt="Комплект видеонаблюдения для склада">
+        <span class="pct-badge">компл.</span>
+        <span class="loc-bar">📍 Екатеринбург</span>
+      </div>
+      <div class="price-line">от 18 000 ₽</div>
+      <div class="pname">Комплект видеонаблюдения для склада</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Казань" data-type="Материальный" data-methods="Продажа,Обмен,Безвозмездно" data-category="Для дома и дачи" data-subcategory="Инструменты">
+      <div class="img-wrap">
+        <img src="images/photos/toolbox.jpg" alt="Ящик с ручным инструментом">
+        <span class="pct-badge">компл.</span>
+        <span class="loc-bar">📍 Казань</span>
+      </div>
+      <div class="price-line">от 3 500 ₽</div>
+      <div class="pname">Ящик с ручным инструментом</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Ростов-на-Дону" data-type="Материальный" data-methods="Продажа,Обмен" data-category="Хобби и отдых" data-subcategory="Велосипеды">
+      <div class="img-wrap">
+        <img src="images/photos/cargo-bike.jpg" alt="Велосипед грузовой для доставки">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Ростов-на-Дону</span>
+      </div>
+      <div class="price-line">от 42 000 ₽</div>
+      <div class="pname">Велосипед грузовой для доставки</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Казань" data-type="Оборудование" data-methods="Аренда,Лизинг" data-category="Транспорт" data-subcategory="Легковые автомобили">
+      <div class="img-wrap">
+        <img src="images/photos/car-rental.jpg" alt="Легковой автомобиль в аренду">
+        <span class="pct-badge">сутки</span>
+        <span class="loc-bar">📍 Казань</span>
+      </div>
+      <div class="price-line">от 3 200 ₽/сутки</div>
+      <div class="pname">Легковой автомобиль в аренду</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Омск" data-type="Оборудование" data-methods="Аренда,Продажа" data-category="Транспорт" data-subcategory="Аренда спецтехники">
+      <div class="img-wrap">
+        <img src="images/photos/mini-tractor.jpg" alt="Мини-трактор для участка">
+        <span class="pct-badge">сутки</span>
+        <span class="loc-bar">📍 Омск</span>
+      </div>
+      <div class="price-line">от 1 800 ₽/сутки</div>
+      <div class="pname">Мини-трактор для участка</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Санкт-Петербург" data-type="Материальный" data-methods="Аренда" data-category="Недвижимость" data-subcategory="Склады и коммерческая недвижимость">
+      <div class="img-wrap">
+        <img src="images/photos/office-rent.jpg" alt="Офис в бизнес-центре в аренду">
+        <span class="pct-badge">м²</span>
+        <span class="loc-bar">📍 Санкт-Петербург</span>
+      </div>
+      <div class="price-line">от 950 ₽/м² в год</div>
+      <div class="pname">Офис в бизнес-центре в аренду</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Тюмень" data-type="Материальный" data-methods="Продажа,Обмен" data-category="Недвижимость" data-subcategory="Земельные участки">
+      <div class="img-wrap">
+        <img src="images/photos/land-plot.jpg" alt="Земельный участок под застройку">
+        <span class="pct-badge">сот.</span>
+        <span class="loc-bar">📍 Тюмень</span>
+      </div>
+      <div class="price-line">от 65 000 ₽/сотка</div>
+      <div class="pname">Земельный участок под застройку</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Челябинск" data-type="Оборудование" data-methods="Продажа,Аренда" data-category="Электроника" data-subcategory="Оргтехника">
+      <div class="img-wrap">
+        <img src="images/photos/mfu-printer.jpg" alt="МФУ (принтер-сканер) для офиса">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Челябинск</span>
+      </div>
+      <div class="price-line">от 14 500 ₽</div>
+      <div class="pname">МФУ (принтер-сканер) для офиса</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Иркутск" data-type="Оборудование" data-methods="Аренда,Продажа" data-category="Электроника" data-subcategory="Видео и аудио">
+      <div class="img-wrap">
+        <img src="images/photos/radio-set.jpg" alt="Комплект раций для стройплощадки">
+        <span class="pct-badge">компл.</span>
+        <span class="loc-bar">📍 Иркутск</span>
+      </div>
+      <div class="price-line">от 6 900 ₽/комплект</div>
+      <div class="pname">Комплект раций для стройплощадки</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Краснодар" data-type="Материальный" data-methods="Продажа,Безвозмездно" data-category="Личные вещи" data-subcategory="Одежда, обувь, аксессуары">
+      <div class="img-wrap">
+        <img src="images/photos/workwear-ppe.jpg" alt="Комплект спецодежды и СИЗ">
+        <span class="pct-badge">компл.</span>
+        <span class="loc-bar">📍 Краснодар</span>
+      </div>
+      <div class="price-line">от 2 400 ₽/комплект</div>
+      <div class="pname">Комплект спецодежды и СИЗ</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Нижний Новгород" data-type="Материальный" data-methods="Аренда,Продажа" data-category="Личные вещи" data-subcategory="Одежда, обувь, аксессуары">
+      <div class="img-wrap">
+        <img src="images/photos/camping-tent.jpg" alt="Палатка туристическая для командировок">
+        <span class="pct-badge">шт.</span>
+        <span class="loc-bar">📍 Нижний Новгород</span>
+      </div>
+      <div class="price-line">от 3 100 ₽</div>
+      <div class="pname">Палатка туристическая для командировок</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Краснодар" data-type="Материальный" data-methods="Продажа,Обмен" data-category="Продовольственные товары" data-subcategory="Овощи и фрукты">
+      <div class="img-wrap">
+        <img src="images/photos/potato-crate.jpg" alt="Картофель урожая этого года">
+        <span class="pct-badge">кг</span>
+        <span class="loc-bar">📍 Краснодар</span>
+      </div>
+      <div class="price-line">от 28 ₽/кг</div>
+      <div class="pname">Картофель урожая этого года</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Алтайский край" data-type="Материальный" data-methods="Продажа,Обмен,Безвозмездно" data-category="Продовольственные товары" data-subcategory="Мёд и продукты пчеловодства">
+      <div class="img-wrap">
+        <img src="images/photos/honey-jar.jpg" alt="Мёд натуральный липовый">
+        <span class="pct-badge">кг</span>
+        <span class="loc-bar">📍 Алтайский край</span>
+      </div>
+      <div class="price-line">от 650 ₽/кг</div>
+      <div class="pname">Мёд натуральный липовый</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Воронеж" data-type="Материальный" data-methods="Продажа,Рассрочка" data-category="Продовольственные товары" data-subcategory="Крупы, мука и бакалея">
+      <div class="img-wrap">
+        <img src="images/photos/wheat-flour.jpg" alt="Мука пшеничная высшего сорта">
+        <span class="pct-badge">тонн</span>
+        <span class="loc-bar">📍 Воронеж</span>
+      </div>
+      <div class="price-line">от 32 000 ₽/тонна</div>
+      <div class="pname">Мука пшеничная высшего сорта</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Вологда" data-type="Материальный" data-methods="Продажа,Обмен" data-category="Продовольственные товары" data-subcategory="Мясная и молочная продукция">
+      <div class="img-wrap">
+        <img src="images/photos/milk-bottles.jpg" alt="Молоко фермерское">
+        <span class="pct-badge">л</span>
+        <span class="loc-bar">📍 Вологда</span>
+      </div>
+      <div class="price-line">от 95 ₽/л</div>
+      <div class="pname">Молоко фермерское</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Москва" data-type="Материальный" data-methods="Продажа,Участие в проекте" data-category="Недвижимость" data-subcategory="Дома, дачи, коттеджи">
+      <div class="img-wrap">
+        <img src="images/photos/house-tecla.jpg" alt="Дом «Эко-Купол», 42 м²">
+        <span class="pct-badge">шт</span>
+        <span class="loc-bar">📍 Москва</span>
+      </div>
+      <div class="price-line">от 1 850 000 ₽</div>
+      <div class="pname">Дом «Эко-Купол» · 42 м² · проект «Строительный 3д принтер»</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Москва" data-type="Материальный" data-methods="Продажа,Участие в проекте" data-category="Недвижимость" data-subcategory="Дома, дачи, коттеджи">
+      <div class="img-wrap">
+        <img src="images/photos/house-amie.jpg" alt="Дом «Аркада», 27 м²">
+        <span class="pct-badge">шт</span>
+        <span class="loc-bar">📍 Москва</span>
+      </div>
+      <div class="price-line">от 1 400 000 ₽</div>
+      <div class="pname">Дом «Аркада» · 27 м² · проект «Строительный 3д принтер»</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Москва" data-type="Материальный" data-methods="Продажа,Участие в проекте" data-category="Недвижимость" data-subcategory="Дома, дачи, коттеджи">
+      <div class="img-wrap">
+        <img src="images/photos/house-serendix.jpg" alt="Дом «Сфера», 14 м²">
+        <span class="pct-badge">шт</span>
+        <span class="loc-bar">📍 Москва</span>
+      </div>
+      <div class="price-line">от 690 000 ₽</div>
+      <div class="pname">Дом «Сфера» · 14 м² · проект «Строительный 3д принтер»</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Пермь" data-type="Материальный" data-methods="Продажа,Участие в проекте" data-category="Продовольственные товары" data-subcategory="Овощи и фрукты">
+      <div class="img-wrap">
+        <img src="images/photos/vegbox-csa.jpg" alt="Коробка «Мини» — зелень и овощи">
+        <span class="pct-badge">нед.</span>
+        <span class="loc-bar">📍 Пермь</span>
+      </div>
+      <div class="price-line">от 1 200 ₽/нед.</div>
+      <div class="pname">Коробка «Мини» · зелень и овощи · проект «Круглогодичная теплица»</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Пермь" data-type="Материальный" data-methods="Продажа,Участие в проекте" data-category="Продовольственные товары" data-subcategory="Овощи и фрукты">
+      <div class="img-wrap">
+        <img src="images/photos/vegbox-nl.jpg" alt="Коробка «Стандарт» — зелень и овощи">
+        <span class="pct-badge">нед.</span>
+        <span class="loc-bar">📍 Пермь</span>
+      </div>
+      <div class="price-line">от 2 100 ₽/нед.</div>
+      <div class="pname">Коробка «Стандарт» · зелень и овощи · проект «Круглогодичная теплица»</div>
+    </a>
+    <a class="ptile" href="resource.html" data-city="Пермь" data-type="Материальный" data-methods="Продажа,Участие в проекте" data-category="Продовольственные товары" data-subcategory="Овощи и фрукты">
+      <div class="img-wrap">
+        <img src="images/photos/vegbox-csa.jpg" alt="Коробка «Семейная» — зелень и овощи">
+        <span class="pct-badge">нед.</span>
+        <span class="loc-bar">📍 Пермь</span>
+      </div>
+      <div class="price-line">от 3 400 ₽/нед.</div>
+      <div class="pname">Коробка «Семейная» · зелень и овощи · проект «Круглогодичная теплица»</div>
+    </a>
+</div>
+      <div class="empty-state" id="resources-empty" hidden>Ничего не нашлось по заданным фильтрам. <a href="#" id="reset-filters">Сбросить фильтры</a></div>
+      </div>
+      </div>
+      <div class="filter-panel" id="resources-filter-panel">
+        <div class="section-title">Фильтр</div>
+        <div class="field">
+          <label>Категория <span class="stat-note" title="Дерево категорий, как разделы на Авито">ⓘ</span></label>
+          <select class="input" id="filter-category">
+            <option value="">Любая</option>
+            <option value="Транспорт">🚗 Транспорт</option>
+            <option value="Недвижимость">🏠 Недвижимость</option>
+            <option value="Услуги">🛠️ Услуги</option>
+            <option value="Личные вещи">👕 Личные вещи</option>
+            <option value="Продовольственные товары">🥕 Продовольственные товары</option>
+            <option value="Для дома и дачи">🏡 Для дома и дачи</option>
+            <option value="Запчасти и аксессуары">⚙️ Запчасти и аксессуары</option>
+            <option value="Электроника">💻 Электроника</option>
+            <option value="Хобби и отдых">🎨 Хобби и отдых</option>
+            <option value="Животные">🐾 Животные</option>
+            <option value="Бизнес и оборудование">🏢 Бизнес и оборудование</option>
+          </select>
+        </div>
+        <div class="field" id="subcategory-field" hidden>
+          <label>Подкатегория</label>
+          <select class="input" id="filter-subcategory">
+            <option value="">Любая</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Город <span class="stat-note" title="Показать ресурсы только из выбранного города">ⓘ</span></label>
+          <input class="input" id="filter-city" list="city-options" placeholder="Начните вводить город">
+          <datalist id="city-options">
+            <option value="Москва"><option value="Красноярск"><option value="Сочи"><option value="Новосибирск"><option value="Екатеринбург"><option value="Казань"><option value="Ростов-на-Дону"><option value="Пермь"><option value="Уфа"><option value="Самара"><option value="Омск"><option value="Челябинск"><option value="Нижний Новгород"><option value="Волгоград"><option value="Краснодар"><option value="Тюмень"><option value="Иркутск">
+          </datalist>
+        </div>
+        <div class="field">
+          <label>Тип <span class="stat-note" title="Материальный — вещи, Оборудование — техника, Финансовый — деньги">ⓘ</span></label>
+          <select class="input" id="filter-type">
+            <option value="">Любой</option>
+            <option value="Материальный">Материальный</option>
+            <option value="Оборудование">Оборудование</option>
+            <option value="Финансовый">Финансовый</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Способ получения <span class="stat-note" title="Можно выбрать несколько — начните вводить и выберите из списка">ⓘ</span></label>
+          <input class="input" id="filter-method-input" list="method-options" placeholder="Например, аренда">
+          <datalist id="method-options">
+            <option value="Продажа"><option value="Аренда"><option value="Рассрочка"><option value="Лизинг"><option value="Безвозмездно"><option value="Обмен"><option value="Участие в проекте">
+          </datalist>
+          <div class="filter-chips" id="method-chips"></div>
+        </div>
+        <button class="button secondary" id="filter-reset" style="width:100%">Сбросить</button>
+      </div>
+    </div>
+    <div class="site-footer">
+      <a href="#">о сайте</a><a href="#">помощь</a><a href="#">правила</a><a href="#">разработчикам</a><a href="vacancies.html">вакансии</a>
+    </div>
+
+  </main>
+</div>
+
+<div class="modal-overlay" id="add-resource-modal" hidden>
+  <div class="modal wide">
+    <div class="modal-head">
+      <h2>Добавить ресурс</h2>
+      <button class="modal-close" id="add-resource-close" type="button">✕</button>
+    </div>
+    <p class="modal-hint">Заполните карточку ресурса — она появится в каталоге и будет видна другим участникам платформы. Поля со звёздочкой обязательны.</p>
+
+    <div class="field" id="field-title">
+      <label>Название *</label>
+      <input class="input" id="res-title" placeholder="Например, Пельмени домашней лепки">
+      <div class="field-error">Укажите название ресурса</div>
+    </div>
+
+    <div class="field" id="field-type">
+      <label>Тип ресурса *</label>
+      <div class="radio-group">
+        <label class="radio-option"><input type="radio" name="res-type" value="Материальный"> Материальный</label>
+        <label class="radio-option"><input type="radio" name="res-type" value="Оборудование"> Оборудование</label>
+        <label class="radio-option"><input type="radio" name="res-type" value="Финансовый"> Финансовый</label>
+      </div>
+      <div class="field-error">Выберите тип ресурса</div>
+    </div>
+
+    <div class="form-two-col">
+      <div class="field" id="field-category">
+        <label>Категория *</label>
+        <select class="input" id="res-category">
+          <option value="">Выберите категорию</option>
+        </select>
+        <div class="field-error">Выберите категорию</div>
+      </div>
+      <div class="field" id="field-subcategory" hidden>
+        <label>Подкатегория</label>
+        <select class="input" id="res-subcategory">
+          <option value="">Любая</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Описание</label>
+      <textarea class="input" id="res-description" rows="3" placeholder="Кратко опишите ресурс: состояние, особенности, условия использования"></textarea>
+    </div>
+
+    <div class="form-two-col">
+      <div class="field">
+        <label>Количество</label>
+        <input class="input" id="res-qty" type="number" min="0" placeholder="1">
+      </div>
+      <div class="field">
+        <label>Единица измерения</label>
+        <input class="input" id="res-unit" placeholder="шт., кг, м², сутки…">
+      </div>
+    </div>
+
+    <div class="field" id="field-city">
+      <label>Город *</label>
+      <input class="input" id="res-city" list="city-options" placeholder="Начните вводить город">
+      <div class="field-error">Укажите город</div>
+    </div>
+
+    <div class="field" id="field-methods">
+      <label>Способы получения * <span class="stat-note" title="Можно выбрать несколько — как ресурс можно получить: аренда, продажа, обмен и т.д.">ⓘ</span></label>
+      <div class="chip-toggle-group" id="res-method-toggles"></div>
+      <div class="field-error">Выберите хотя бы один способ получения</div>
+    </div>
+
+    <div class="field" id="res-method-details-field" hidden>
+      <label>Условия по каждому способу</label>
+      <div class="method-detail-list" id="res-method-details"></div>
+    </div>
+
+    <div class="field">
+      <label>Фото</label>
+      <label class="photo-upload" for="res-photo-input">📷 Добавить фото</label>
+      <input type="file" id="res-photo-input" accept="image/*" multiple hidden>
+      <div class="photo-preview-list" id="res-photo-preview"></div>
+    </div>
+
+    <div class="modal-actions">
+      <button class="button secondary" id="add-resource-cancel" type="button">Отмена</button>
+      <button class="button" id="add-resource-save" type="button">Сохранить</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="add-resource-toast">✓ Ресурс добавлен в каталог</div>
+
+<script>
+var selectedMethods = [];
+var methodOptions = Array.from(document.querySelectorAll('#method-options option')).map(function (o) { return o.value; });
+
+function renderMethodChips() {
+  var box = document.getElementById('method-chips');
+  box.innerHTML = selectedMethods.map(function (s, i) {
+    return '<span class="chip">' + s + ' <span class="chip-remove" data-i="' + i + '">✕</span></span>';
+  }).join('');
+  box.querySelectorAll('.chip-remove').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      selectedMethods.splice(parseInt(btn.dataset.i, 10), 1);
+      renderMethodChips();
+      applyFilters();
+    });
+  });
+}
+
+document.getElementById('filter-method-input').addEventListener('input', function (e) {
+  var val = e.target.value.trim();
+  if (methodOptions.indexOf(val) !== -1 && selectedMethods.indexOf(val) === -1) {
+    selectedMethods.push(val);
+    e.target.value = '';
+    renderMethodChips();
+    applyFilters();
+  }
+});
+
+// Дерево категорий каталога (как на Авито) — верхний уровень + подкатегории
+var CATEGORY_TREE = {
+  'Транспорт': ['Легковые автомобили', 'Грузовики и спецтехника', 'Мотоциклы и мототехника', 'Аренда спецтехники'],
+  'Недвижимость': ['Квартиры и комнаты', 'Дома, дачи, коттеджи', 'Гаражи и машиноместа', 'Земельные участки', 'Склады и коммерческая недвижимость'],
+  'Услуги': ['Ремонт и строительство', 'Перевозки и доставка', 'Бытовые услуги', 'Деловые услуги'],
+  'Личные вещи': ['Одежда, обувь, аксессуары', 'Товары для детей', 'Часы и украшения', 'Красота и здоровье'],
+  'Продовольственные товары': ['Овощи и фрукты', 'Мясная и молочная продукция', 'Крупы, мука и бакалея', 'Мёд и продукты пчеловодства', 'Напитки'],
+  'Для дома и дачи': ['Ремонт и стройматериалы', 'Инструменты', 'Мебель и интерьер', 'Бытовая техника', 'Растения'],
+  'Запчасти и аксессуары': ['Запчасти для техники', 'Шины, диски и колёса', 'Аксессуары'],
+  'Электроника': ['Ноутбуки и компьютеры', 'Телефоны', 'Оргтехника', 'Видео и аудио'],
+  'Хобби и отдых': ['Велосипеды', 'Спорт и отдых', 'Музыкальные инструменты', 'Книги'],
+  'Животные': ['Товары для животных', 'Ветеринарные услуги'],
+  'Бизнес и оборудование': ['Оборудование для бизнеса', 'Готовый бизнес', 'Финансирование'],
+};
+
+var selectedCategory = '';
+var selectedSubcategory = '';
+var filterCategorySelect = document.getElementById('filter-category');
+var filterSubcategorySelect = document.getElementById('filter-subcategory');
+var subcategoryField = document.getElementById('subcategory-field');
+
+function populateSubcategories(cat) {
+  var subs = CATEGORY_TREE[cat] || [];
+  filterSubcategorySelect.innerHTML = '<option value="">Любая</option>' +
+    subs.map(function (s) { return '<option value="' + s + '">' + s + '</option>'; }).join('');
+  subcategoryField.hidden = subs.length === 0;
+}
+
+filterCategorySelect.addEventListener('change', function () {
+  selectedCategory = filterCategorySelect.value;
+  selectedSubcategory = '';
+  populateSubcategories(selectedCategory);
+  applyFilters();
+});
+filterSubcategorySelect.addEventListener('change', function () {
+  selectedSubcategory = filterSubcategorySelect.value;
+  applyFilters();
+});
+
+function applyFilters() {
+  resourcesHome.hidden = true;
+  resourcesFlat.hidden = false;
+  flatSectionTitle.textContent = selectedCategory || 'Все ресурсы';
+  var city = document.getElementById('filter-city').value.trim().toLowerCase();
+  var type = document.getElementById('filter-type').value;
+  var cards = document.querySelectorAll('#resources-grid .ptile');
+  var visibleCount = 0;
+  cards.forEach(function (card) {
+    var cardCity = (card.dataset.city || '').toLowerCase();
+    var cardMethods = (card.dataset.methods || '').split(',').filter(Boolean);
+    var cityOk = !city || cardCity.indexOf(city) !== -1;
+    var typeOk = !type || card.dataset.type === type;
+    var categoryOk = !selectedCategory || card.dataset.category === selectedCategory;
+    var subcategoryOk = !selectedSubcategory || card.dataset.subcategory === selectedSubcategory;
+    var methodsOk = selectedMethods.length === 0 || selectedMethods.some(function (m) { return cardMethods.indexOf(m) !== -1; });
+    var show = cityOk && typeOk && categoryOk && subcategoryOk && methodsOk;
+    card.style.display = show ? '' : 'none';
+    if (show) visibleCount++;
+  });
+  document.getElementById('resources-empty').hidden = visibleCount > 0;
+}
+document.getElementById('filter-city').addEventListener('input', applyFilters);
+document.getElementById('filter-type').addEventListener('change', applyFilters);
+
+function resetFilters() {
+  document.getElementById('filter-city').value = '';
+  document.getElementById('filter-type').value = '';
+  filterCategorySelect.value = '';
+  selectedCategory = '';
+  selectedSubcategory = '';
+  subcategoryField.hidden = true;
+  selectedMethods = [];
+  renderMethodChips();
+  showHomeView();
+}
+document.getElementById('filter-reset').addEventListener('click', resetFilters);
+document.getElementById('reset-filters').addEventListener('click', function (e) { e.preventDefault(); resetFilters(); });
+
+// Переключатель вида: плиткой / списком
+var viewGrid = document.getElementById('resources-grid');
+var viewListBtn = document.getElementById('view-list-btn');
+var viewTileBtn = document.getElementById('view-tile-btn');
+function ensureListMeta(grid) {
+  grid.querySelectorAll('.ptile').forEach(function (p) {
+    if (p.querySelector('.list-meta')) return;
+    var price = p.querySelector('.price-line');
+    var badge = p.querySelector('.pct-badge');
+    var loc = p.querySelector('.loc-bar');
+    var meta = document.createElement('div');
+    meta.className = 'list-meta';
+    meta.textContent = (price ? price.textContent + ' · ' : (badge ? badge.textContent + ' · ' : '')) + (loc ? loc.textContent : '');
+    p.querySelector('.pname').insertAdjacentElement('afterend', meta);
+  });
+}
+viewListBtn.addEventListener('click', function () {
+  ensureListMeta(viewGrid);
+  viewGrid.classList.add('list-mode');
+  viewListBtn.classList.add('active'); viewTileBtn.classList.remove('active');
+});
+viewTileBtn.addEventListener('click', function () {
+  viewGrid.classList.remove('list-mode');
+  viewTileBtn.classList.add('active'); viewListBtn.classList.remove('active');
+});
+
+// Домашний вид каталога: «Все ресурсы» + ряд по каждой непустой категории (4 плитки + «Смотреть все»)
+var resourcesHome = document.getElementById('resources-home');
+var resourcesFlat = document.getElementById('resources-flat');
+var resourcesFilterPanel = document.getElementById('resources-filter-panel');
+var flatSectionTitle = document.getElementById('flat-section-title');
+var homeBuilt = false;
+
+function buildHomeView() {
+  if (homeBuilt) return;
+  homeBuilt = true;
+  var allCards = Array.prototype.slice.call(document.querySelectorAll('#resources-grid .ptile'));
+  var rows = [{ title: 'Все ресурсы', key: '', cards: allCards }];
+  Object.keys(CATEGORY_TREE).forEach(function (cat) {
+    rows.push({ title: cat, key: cat, cards: allCards.filter(function (c) { return c.dataset.category === cat; }) });
+  });
+  var html = '';
+  rows.forEach(function (row) {
+    if (row.cards.length === 0) return;
+    var href = row.key ? 'resources.html?category=' + encodeURIComponent(row.key) : 'resources.html?view=all';
+    html += '<div class="shelf-row"><div class="shelf-row-title"><span>' + row.title + '</span></div><div class="ptile-grid">';
+    row.cards.slice(0, 4).forEach(function (card) {
+      var clone = card.cloneNode(true);
+      clone.style.display = '';
+      html += clone.outerHTML;
+    });
+    html += '<a class="view-all-tile" href="' + href + '"><span class="view-all-arrow">→</span>Смотреть все</a>';
+    html += '</div></div>';
+  });
+  resourcesHome.innerHTML = html;
+}
+
+function showHomeView() {
+  buildHomeView();
+  resourcesHome.hidden = false;
+  resourcesFlat.hidden = true;
+}
+
+function showFlatView(catParam) {
+  if (catParam && CATEGORY_TREE[catParam]) {
+    filterCategorySelect.value = catParam;
+    selectedCategory = catParam;
+    populateSubcategories(catParam);
+  } else {
+    filterCategorySelect.value = '';
+    selectedCategory = '';
+    selectedSubcategory = '';
+    subcategoryField.hidden = true;
+  }
+  applyFilters();
+}
+
+(function initResourcesView() {
+  var params = new URLSearchParams(location.search);
+  var catParam = params.get('category');
+  var viewAll = params.get('view') === 'all';
+  if (catParam || viewAll) {
+    showFlatView(catParam);
+  } else {
+    showHomeView();
+  }
+})();
+</script>
+
+<script>
+// Форма «Добавить ресурс» в модалке (паттерн модалки — см. my-page.html «Показ профиля другим
+// участникам»). Переиспользует CATEGORY_TREE и methodOptions, объявленные в скрипте выше.
+// Первый прецедент формы создания сущности в проекте — переиспользуй паттерн в других каталогах.
+(function () {
+  var openBtn = document.getElementById('add-resource-btn');
+  var modal = document.getElementById('add-resource-modal');
+  var closeBtn = document.getElementById('add-resource-close');
+  var cancelBtn = document.getElementById('add-resource-cancel');
+  var saveBtn = document.getElementById('add-resource-save');
+  var toast = document.getElementById('add-resource-toast');
+
+  var categorySelect = document.getElementById('res-category');
+  var subcategoryField = document.getElementById('field-subcategory');
+  var subcategorySelect = document.getElementById('res-subcategory');
+  var methodToggleBox = document.getElementById('res-method-toggles');
+  var methodDetailsField = document.getElementById('res-method-details-field');
+  var methodDetailsBox = document.getElementById('res-method-details');
+  var photoInput = document.getElementById('res-photo-input');
+  var photoPreviewBox = document.getElementById('res-photo-preview');
+
+  var resMethodValues = {};
+  var resPhotos = []; // dataURL-и превью, реальная загрузка на сервер не выполняется (демо-прототип)
+
+  // Категории — единый источник CATEGORY_TREE (см. выше), без дублирования списка
+  Object.keys(CATEGORY_TREE).forEach(function (cat) {
+    var opt = document.createElement('option');
+    opt.value = cat;
+    opt.textContent = cat;
+    categorySelect.appendChild(opt);
+  });
+  categorySelect.addEventListener('change', function () {
+    var subs = CATEGORY_TREE[categorySelect.value] || [];
+    subcategorySelect.innerHTML = '<option value="">Любая</option>' +
+      subs.map(function (s) { return '<option value="' + s + '">' + s + '</option>'; }).join('');
+    subcategoryField.hidden = subs.length === 0;
+  });
+
+  // Способы получения — чипы-переключатели поверх того же списка methodOptions, что и в фильтре
+  methodOptions.forEach(function (m) {
+    var chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = 'chip chip-toggle';
+    chip.textContent = m;
+    chip.dataset.method = m;
+    chip.addEventListener('click', function () {
+      chip.classList.toggle('selected');
+      document.getElementById('field-methods').classList.remove('invalid');
+      renderMethodDetails();
+    });
+    methodToggleBox.appendChild(chip);
+  });
+
+  function renderMethodDetails() {
+    var selected = Array.prototype.slice.call(methodToggleBox.querySelectorAll('.chip-toggle.selected')).map(function (c) { return c.dataset.method; });
+    methodDetailsField.hidden = selected.length === 0;
+    methodDetailsBox.innerHTML = selected.map(function (m) {
+      var val = (resMethodValues[m] || '').replace(/"/g, '&quot;');
+      return '<div class="method-detail-row"><span class="mdr-label">' + m + '</span>' +
+        '<input class="input" data-method="' + m + '" placeholder="Цена/условия, например «от 25 000 ₽/сутки»" value="' + val + '"></div>';
+    }).join('');
+    methodDetailsBox.querySelectorAll('input').forEach(function (inp) {
+      inp.addEventListener('input', function () { resMethodValues[inp.dataset.method] = inp.value; });
+    });
+  }
+
+  // Фото — только превью на клиенте (FileReader), без загрузки на сервер
+  photoInput.addEventListener('change', function (e) {
+    Array.prototype.forEach.call(e.target.files, function (file) {
+      var reader = new FileReader();
+      reader.onload = function (ev) {
+        resPhotos.push(ev.target.result);
+        renderPhotoPreview();
+      };
+      reader.readAsDataURL(file);
+    });
+    photoInput.value = '';
+  });
+
+  function renderPhotoPreview() {
+    photoPreviewBox.innerHTML = '';
+    resPhotos.forEach(function (src, i) {
+      var item = document.createElement('div');
+      item.className = 'photo-preview-item';
+      item.innerHTML = '<img src="' + src + '" alt=""><button type="button" class="photo-preview-remove" data-i="' + i + '">✕</button>';
+      photoPreviewBox.appendChild(item);
+    });
+    photoPreviewBox.querySelectorAll('.photo-preview-remove').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        resPhotos.splice(parseInt(btn.dataset.i, 10), 1);
+        renderPhotoPreview();
+      });
+    });
+  }
+
+  function resetAddResourceForm() {
+    document.getElementById('res-title').value = '';
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="res-type"]'), function (r) { r.checked = false; });
+    categorySelect.value = '';
+    subcategoryField.hidden = true;
+    subcategorySelect.innerHTML = '<option value="">Любая</option>';
+    document.getElementById('res-description').value = '';
+    document.getElementById('res-qty').value = '';
+    document.getElementById('res-unit').value = '';
+    document.getElementById('res-city').value = '';
+    Array.prototype.forEach.call(methodToggleBox.querySelectorAll('.chip-toggle'), function (c) { c.classList.remove('selected'); });
+    resMethodValues = {};
+    renderMethodDetails();
+    resPhotos = [];
+    renderPhotoPreview();
+    ['field-title', 'field-type', 'field-category', 'field-city', 'field-methods'].forEach(function (id) {
+      document.getElementById(id).classList.remove('invalid');
+    });
+  }
+
+  function openModal() {
+    resetAddResourceForm();
+    modal.hidden = false;
+  }
+  function closeModal() { modal.hidden = true; }
+
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  cancelBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+
+  function validateAddResourceForm() {
+    var ok = true;
+    function mark(id, bad) {
+      document.getElementById(id).classList.toggle('invalid', bad);
+      if (bad) ok = false;
+    }
+    mark('field-title', !document.getElementById('res-title').value.trim());
+    mark('field-type', !document.querySelector('input[name="res-type"]:checked'));
+    mark('field-category', !categorySelect.value);
+    mark('field-city', !document.getElementById('res-city').value.trim());
+    mark('field-methods', methodToggleBox.querySelectorAll('.chip-toggle.selected').length === 0);
+    return ok;
+  }
+
+  function escapeHtml(s) {
+    return (s || '').replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function buildResourceCard() {
+    var title = document.getElementById('res-title').value.trim();
+    var type = document.querySelector('input[name="res-type"]:checked').value;
+    var category = categorySelect.value;
+    var subcategory = subcategorySelect.value;
+    var unit = document.getElementById('res-unit').value.trim() || 'шт.';
+    var city = document.getElementById('res-city').value.trim();
+    var selectedChips = Array.prototype.slice.call(methodToggleBox.querySelectorAll('.chip-toggle.selected')).map(function (c) { return c.dataset.method; });
+    var firstDetail = resMethodValues[selectedChips[0]];
+    var priceLine = firstDetail ? firstDetail : 'Цена по запросу';
+
+    var a = document.createElement('a');
+    a.className = 'ptile';
+    a.href = 'resource.html';
+    a.dataset.city = city;
+    a.dataset.type = type;
+    a.dataset.methods = selectedChips.join(',');
+    a.dataset.category = category;
+    a.dataset.subcategory = subcategory;
+
+    var mediaHtml = resPhotos.length
+      ? '<img src="' + resPhotos[0] + '" alt="' + escapeHtml(title) + '">'
+      : '<div class="org-logo" style="background:linear-gradient(135deg,var(--teal-tint),var(--gold-tint));color:var(--teal-dark)">' + escapeHtml(title.slice(0, 2).toUpperCase()) + '</div>';
+
+    a.innerHTML =
+      '<div class="img-wrap">' + mediaHtml +
+      '<span class="pct-badge">' + escapeHtml(unit) + '</span>' +
+      '<span class="loc-bar">📍 ' + escapeHtml(city) + '</span></div>' +
+      '<div class="price-line">' + escapeHtml(priceLine) + '</div>' +
+      '<div class="pname">' + escapeHtml(title) + '</div>';
+    return a;
+  }
+
+  var toastTimer;
+  function showToast() {
+    clearTimeout(toastTimer);
+    toast.classList.add('show');
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2600);
+  }
+
+  saveBtn.addEventListener('click', function () {
+    if (!validateAddResourceForm()) return;
+    var card = buildResourceCard();
+    var grid = document.getElementById('resources-grid');
+    grid.insertBefore(card, grid.firstChild);
+    homeBuilt = false; // домашние карусели категорий перестроятся заново при следующем открытии
+    closeModal();
+    showToast();
+    showFlatView(); // переключаем на плоский список «Все ресурсы» — новая карточка сразу видна
+    card.classList.add('new-flash');
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setTimeout(function () { card.classList.remove('new-flash'); }, 1800);
+  });
+})();
+</script>
+</body>
+</html>

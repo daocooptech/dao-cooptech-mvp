@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Лента — cooptech</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <span class="logo"><img class="logo-img" src="data:image/png;base64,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" alt="cooptech"></span>
+    <span class="platform-name">Социально-экономическая платформа</span>
+  </div>
+  <div class="topbar-right">
+    <input class="topbar-search" placeholder="Поиск по платформе...">
+    <a href="#">настройки</a>
+    <a href="login.html">выйти</a>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <nav>
+      <a href="my-page.html" class="">Моя страница</a>
+      <a href="messages.html" class="">Сообщения</a>
+      <a href="people.html" class="">Люди</a>
+      <a href="skills.html" class="">Навыки</a>
+      <a href="vacancies.html" class="">Вакансии</a>
+      <a href="resources.html" class="">Ресурсы</a>
+      <a href="projects.html" class="">Проекты</a>
+      <a href="organizations.html" class="">Организации</a>
+    </nav>
+    <div class="ext-title">Расширения</div>
+    <nav>
+      <a href="ext-analytics.html">Аналитика</a>
+      <a href="digital-assets.html">Цифровые активы</a>
+      <a href="wallet.html">Кошелёк</a>
+      <a href="ext-education.html">Образование</a>
+      <a href="ext-programs.html">Целевые программы</a>
+      <a href="ext-auctions.html">Аукционы</a>
+      <a href="ext-libraries.html">Библиотеки</a>
+      <a href="ext-barter.html">Бартер</a>
+      <a href="ext-drive.html">Диск</a>
+      <a href="ext-health.html">Здоровье</a>
+      <a href="ext-events.html">Мероприятия</a>
+    </nav>
+  </aside>
+  <main class="main">
+
+    <div class="entity-tabs">
+      <a href="projects.html">Каталог проектов</a>
+      <a href="feed.html" class="active">Лента новостей</a>
+    </div>
+    <div class="page-title">Лента новостей</div>
+    <p style="color:var(--slate);font-size:12.5px;margin:-8px 0 18px;max-width:560px">Здесь собираются новости проектов, на которые вы подписаны. Откройте страницу проекта и нажмите «Подписаться на новости», чтобы видеть его обновления здесь.</p>
+
+    <div class="content-with-filter">
+      <div style="flex:1">
+        <div id="feed-posts"></div>
+        <div class="empty-state" id="feed-empty" hidden>Вы пока не подписаны ни на один проект. <a href="projects.html">Перейти в каталог проектов →</a></div>
+        <div class="empty-state" id="feed-filtered-empty" hidden>Ничего не нашлось по заданным фильтрам. <a href="#" id="feed-filter-reset-link">Сбросить фильтры</a></div>
+      </div>
+      <div class="filter-panel" id="feed-filter-panel" hidden>
+        <div class="section-title">Фильтр</div>
+        <div class="field">
+          <label>Проекты <span class="stat-note" title="Показать новости только выбранных проектов">ⓘ</span></label>
+          <div class="feed-project-select" id="feed-project-select">
+            <button type="button" class="input feed-project-select-btn" id="feed-project-select-btn">Все проекты</button>
+            <div class="feed-project-select-panel" id="feed-project-select-panel" hidden></div>
+          </div>
+        </div>
+        <div class="field">
+          <label>Дата с</label>
+          <input class="input" type="date" id="feed-date-from">
+        </div>
+        <div class="field">
+          <label>Дата по</label>
+          <input class="input" type="date" id="feed-date-to">
+        </div>
+        <div class="field">
+          <label>Упорядочить</label>
+          <select class="input" id="feed-sort">
+            <option value="new">Сначала новые</option>
+            <option value="old">Сначала старые</option>
+          </select>
+        </div>
+        <button class="button secondary" id="feed-filter-reset" style="width:100%">Сбросить</button>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script>
+(function () {
+  var SUB_KEY = 'coop_subscribed_projects';
+  var PROJECT_NEWS = {
+    printer3d: {
+      title: 'Строительный 3д принтер',
+      link: 'project.html',
+      image: 'images/photos/printer3d-construction.jpg',
+      posts: [
+        { avatar: 'https://i.pravatar.cc/128?img=4', name: 'Козлов Артём Викторович', time: '2 часа назад', date: '2026-08-13', hoursAgo: 2, text: 'Присоединился к проекту в качестве сварщика — буду отвечать за сборку каркаса принтера. Рад быть частью команды!', likes: 8, comments: 3 },
+        { avatar: 'https://i.pravatar.cc/128?img=13', name: 'Дашкевич Данил Игоревич', time: 'вчера', date: '2026-08-12', hoursAgo: 24, text: 'Поставлена новая задача: разработать управляющую программу для ЧПУ раскроя металла. Ответственный — Петров Сергей, срок — 2 недели.', likes: 5, comments: 2 },
+        { avatar: 'https://i.pravatar.cc/128?img=9', name: 'Морозова Анна Сергеевна', time: '3 дня назад', date: '2026-08-10', hoursAgo: 72, text: 'Задача выполнена: 3D-модель дома готова, можно приступать к расчёту материалов.', likes: 14, comments: 6 },
+        { avatar: 'https://i.pravatar.cc/128?img=13', name: 'Дашкевич Данил Игоревич', time: '5 дней назад', date: '2026-08-08', hoursAgo: 120, text: 'Провели встречу с командой на площадке — обсудили результаты испытаний каркаса принтера, наметили план на следующий месяц.', likes: 11, comments: 4 },
+        { avatar: 'https://i.pravatar.cc/128?img=47', name: 'Иванова Мария Петровна', time: 'неделю назад', date: '2026-08-06', hoursAgo: 168, text: 'Закупили асинхронные двигатели для каркаса — 4 шт., как и планировали в разделе «Необходимые ресурсы».', likes: 9, comments: 1 }
+      ]
+    },
+    greenhouse: {
+      title: 'Круглогодичная теплица',
+      link: 'project-greenhouse.html',
+      image: 'images/photos/greenhouse.jpg',
+      posts: [
+        { avatar: 'https://i.pravatar.cc/128?img=25', name: 'Медведева Юлия Олеговна', time: '1 час назад', date: '2026-08-13', hoursAgo: 1, text: 'Открыли форму предзаказа на коробки с зеленью — уже 12 заявок за первые сутки, настраиваю аналитику по каналам продаж.', likes: 15, comments: 4 },
+        { avatar: 'https://i.pravatar.cc/128?img=10', name: 'Лебедева Ольга Игоревна', time: '4 часа назад', date: '2026-08-13', hoursAgo: 4, text: 'Присоединилась к проекту — буду отвечать за подбор сортов зелени для первой партии.', likes: 6, comments: 2 },
+        { avatar: '', name: 'ООО «АгроСтрой»', time: '2 дня назад', date: '2026-08-11', hoursAgo: 48, text: 'Завершили этап «Подготовка площадки и фундамент» — переходим к монтажу каркаса теплицы.', likes: 13, comments: 5 },
+        { avatar: 'https://i.pravatar.cc/128?img=19', name: 'Семёнов Николай Петрович', time: '6 дней назад', date: '2026-08-07', hoursAgo: 144, text: 'Закупили LED-досветку и систему капельного орошения — можно переходить к монтажу инженерных систем.', likes: 10, comments: 3 },
+        { avatar: 'https://i.pravatar.cc/128?img=20', name: 'Васильева Татьяна Михайловна', time: '10 дней назад', date: '2026-08-03', hoursAgo: 240, text: 'Оформили пакет документов на регистрацию ООО «АгроСтрой» и права на земельный участок — заявление уже в МФЦ.', likes: 7, comments: 2 }
+      ]
+    }
+  };
+
+  function getSubs() {
+    try { return JSON.parse(localStorage.getItem(SUB_KEY)) || []; } catch (e) { return []; }
+  }
+
+  var postsEl = document.getElementById('feed-posts');
+  var emptyEl = document.getElementById('feed-empty');
+  var filteredEmptyEl = document.getElementById('feed-filtered-empty');
+  var filterPanelEl = document.getElementById('feed-filter-panel');
+  var selectBtn = document.getElementById('feed-project-select-btn');
+  var selectPanel = document.getElementById('feed-project-select-panel');
+  var dateFromEl = document.getElementById('feed-date-from');
+  var dateToEl = document.getElementById('feed-date-to');
+  var sortEl = document.getElementById('feed-sort');
+  var resetBtn = document.getElementById('feed-filter-reset');
+  var resetLink = document.getElementById('feed-filter-reset-link');
+
+  var currentSubs = [];
+  var selected = {}; // slug -> boolean
+
+  function updateSelectBtnLabel() {
+    var subs = currentSubs;
+    var chosen = subs.filter(function (slug) { return selected[slug]; });
+    if (chosen.length === 0) {
+      selectBtn.textContent = 'Ничего не выбрано';
+    } else if (chosen.length === subs.length) {
+      selectBtn.textContent = 'Все проекты';
+    } else {
+      selectBtn.textContent = chosen.map(function (slug) { return PROJECT_NEWS[slug].title; }).join(', ');
+    }
+  }
+
+  function buildProjectSelectPanel(subs) {
+    selectPanel.innerHTML = subs.map(function (slug) {
+      var project = PROJECT_NEWS[slug];
+      return '<label class="feed-project-option">' +
+        '<input type="checkbox" data-slug="' + slug + '"' + (selected[slug] ? ' checked' : '') + '>' +
+        '<img src="' + project.image + '" alt="">' +
+        '<span>' + project.title + '</span></label>';
+    }).join('');
+    Array.prototype.forEach.call(selectPanel.querySelectorAll('input[type="checkbox"]'), function (cb) {
+      cb.addEventListener('change', function () {
+        selected[cb.dataset.slug] = cb.checked;
+        updateSelectBtnLabel();
+        applyFilters();
+      });
+    });
+  }
+
+  selectBtn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    selectPanel.hidden = !selectPanel.hidden;
+  });
+  document.addEventListener('click', function (e) {
+    if (!selectPanel.hidden && !document.getElementById('feed-project-select').contains(e.target)) {
+      selectPanel.hidden = true;
+    }
+  });
+
+  function applyFilters() {
+    var subs = currentSubs;
+    var chosenSlugs = subs.filter(function (slug) { return selected[slug]; });
+    var from = dateFromEl.value;
+    var to = dateToEl.value;
+    var sortOrder = sortEl.value;
+
+    var items = [];
+    chosenSlugs.forEach(function (slug) {
+      var project = PROJECT_NEWS[slug];
+      project.posts.forEach(function (p) {
+        var dateOk = (!from || p.date >= from) && (!to || p.date <= to);
+        if (dateOk) items.push({ project: project, post: p });
+      });
+    });
+
+    items.sort(function (a, b) {
+      return sortOrder === 'old' ? (b.post.hoursAgo - a.post.hoursAgo) : (a.post.hoursAgo - b.post.hoursAgo);
+    });
+
+    if (!items.length) {
+      postsEl.innerHTML = '';
+      filteredEmptyEl.hidden = false;
+      return;
+    }
+    filteredEmptyEl.hidden = true;
+
+    postsEl.innerHTML = items.map(function (item) {
+      var p = item.post;
+      var project = item.project;
+      var avatarHtml = p.avatar ? '<img class="avatar" src="' + p.avatar + '" alt="' + p.name + '">' : '<div class="avatar"></div>';
+      var projectBadge = '<a class="post-project-badge" href="' + project.link + '">' +
+        '<img src="' + project.image + '" alt="' + project.title + '">' +
+        '<span>' + project.title + '</span></a>';
+      return '<div class="post">' +
+        '<div class="post-head">' + avatarHtml +
+        '<div class="post-info">' +
+        '<div class="post-name-row"><div class="post-name">' + p.name + '</div>' + projectBadge + '</div>' +
+        '<div class="post-time">' + p.time + '</div>' +
+        '</div></div>' +
+        p.text +
+        '<div class="post-engagement">♥ ' + p.likes + ' · ' + p.comments + ' комментари' + (p.comments === 1 ? 'й' : (p.comments >= 2 && p.comments <= 4 ? 'я' : 'ев')) + '</div>' +
+        '</div>';
+    }).join('');
+  }
+
+  function resetFilters() {
+    currentSubs.forEach(function (slug) { selected[slug] = true; });
+    dateFromEl.value = '';
+    dateToEl.value = '';
+    sortEl.value = 'new';
+    buildProjectSelectPanel(currentSubs);
+    updateSelectBtnLabel();
+    applyFilters();
+  }
+  resetBtn.addEventListener('click', resetFilters);
+  resetLink.addEventListener('click', function (e) { e.preventDefault(); resetFilters(); });
+  dateFromEl.addEventListener('change', applyFilters);
+  dateToEl.addEventListener('change', applyFilters);
+  sortEl.addEventListener('change', applyFilters);
+
+  function renderFeed() {
+    currentSubs = getSubs().filter(function (slug) { return PROJECT_NEWS[slug]; });
+    if (!currentSubs.length) {
+      filterPanelEl.hidden = true;
+      postsEl.innerHTML = '';
+      filteredEmptyEl.hidden = true;
+      emptyEl.hidden = false;
+      return;
+    }
+    emptyEl.hidden = true;
+    filterPanelEl.hidden = false;
+    currentSubs.forEach(function (slug) { if (!(slug in selected)) selected[slug] = true; });
+    buildProjectSelectPanel(currentSubs);
+    updateSelectBtnLabel();
+    applyFilters();
+  }
+
+  renderFeed();
+})();
+</script>
+</body>
+</html>

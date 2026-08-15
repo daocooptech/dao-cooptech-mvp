@@ -1,0 +1,6 @@
+# Локальные, машинно-специфичные настройки Claude Code — не для репозитория
+.claude/settings.local.json
+.claude/hooks/.vault-reminder-last
+
+.DS_Store
+Thumbs.db
